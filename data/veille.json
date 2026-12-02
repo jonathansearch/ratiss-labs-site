@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-29T14:31:05",
+  "genere_le": "2026-12-02T00:17:28",
   "fenetre_jours": 4,
   "sources": [
     "arXiv API (export.arxiv.org)",
@@ -10,136 +10,123 @@
     "Fiabilité & hallucinations IA": {
       "source": "arXiv",
       "requete": "abs:\"hallucination\" AND (cat:cs.CL OR cat:cs.AI)",
-      "entrees": []
+      "entrees": [],
+      "erreur": "HTTPError — HTTP Error 403: Forbidden"
     },
     "Vérification & provenance": {
       "source": "arXiv",
       "requete": "(abs:\"provenance\" OR abs:\"watermark\" OR abs:\"attestation\") AND cat:cs.CR",
-      "entrees": []
+      "entrees": [],
+      "erreur": "HTTPError — HTTP Error 403: Forbidden"
     },
     "Quantique — matériel": {
       "source": "arXiv",
       "requete": "cat:quant-ph AND (abs:\"qubit\" OR abs:\"photonic\")",
-      "entrees": []
+      "entrees": [],
+      "erreur": "HTTPError — HTTP Error 403: Forbidden"
     },
     "Quantique — algorithmes": {
       "source": "arXiv",
       "requete": "cat:quant-ph AND (abs:\"algorithm\" OR abs:\"simulation\")",
-      "entrees": []
+      "entrees": [],
+      "erreur": "HTTPError — HTTP Error 403: Forbidden"
     },
     "Audit & intégrité logicielle": {
       "source": "arXiv",
       "requete": "abs:\"supply chain\" AND cat:cs.SE",
-      "entrees": []
+      "entrees": [],
+      "erreur": "HTTPError — HTTP Error 403: Forbidden"
     },
     "Actualité tech": {
       "source": "Hacker News",
       "entrees": [
         {
-          "titre": "AI made self-hosting fun again",
-          "lien": "https://janlukas.blog/posts/ai-self-hosting",
-          "discussion": "https://news.ycombinator.com/item?id=50660180",
-          "points": 1153,
-          "commentaires": 546,
-          "date": "2026-11-26",
+          "titre": "CrowdGPT – A Collaboratively Trained AI",
+          "lien": "https://www.crowdgpt.net/",
+          "discussion": "https://news.ycombinator.com/item?id=50705136",
+          "points": 586,
+          "commentaires": 236,
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
-          "titre": "Group chat where your AI talks behind your back",
-          "lien": "https://construct22.com/",
-          "discussion": "https://news.ycombinator.com/item?id=50663595",
-          "points": 734,
-          "commentaires": 294,
-          "date": "2026-11-27",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "The New York Times warns photographers not to update Photoshop over AI features",
-          "lien": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-          "discussion": "https://news.ycombinator.com/item?id=50647673",
-          "points": 691,
-          "commentaires": 549,
-          "date": "2026-11-25",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-          "lien": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-          "discussion": "https://news.ycombinator.com/item?id=50653477",
-          "points": 422,
-          "commentaires": 336,
-          "date": "2026-11-26",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "US Air Force's cloud computing platform hacked",
-          "lien": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-          "discussion": "https://news.ycombinator.com/item?id=50666375",
-          "points": 361,
-          "commentaires": 216,
-          "date": "2026-11-27",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Tracking Diseases Cured by AI",
-          "lien": "https://diseasescuredbyai.com/",
-          "discussion": "https://news.ycombinator.com/item?id=50657307",
-          "points": 325,
-          "commentaires": 201,
-          "date": "2026-11-26",
+          "titre": "AI is now smarter than me",
+          "lien": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+          "discussion": "https://news.ycombinator.com/item?id=50699176",
+          "points": 265,
+          "commentaires": 273,
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
           "titre": "Woman evicted after landlord's AI assistant told her she could delay rent",
           "lien": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
           "discussion": "https://news.ycombinator.com/item?id=50673521",
-          "points": 224,
-          "commentaires": 184,
+          "points": 235,
+          "commentaires": 185,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
         {
-          "titre": "I'm Scared of AI",
-          "lien": "https://thesoapbox.email/archive/3",
-          "discussion": "https://news.ycombinator.com/item?id=50669561",
+          "titre": "No WiFi on British Airways today: SSL certificate expired",
+          "lien": "https://twitter.com/andrewjscott/status/2127358922671497266",
+          "discussion": "https://news.ycombinator.com/item?id=50703573",
           "points": 220,
-          "commentaires": 255,
-          "date": "2026-11-27",
+          "commentaires": 146,
+          "date": "2026-11-30",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Squashfs: Fix a lot of AI issues and AI style issues",
+          "lien": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "discussion": "https://news.ycombinator.com/item?id=50713966",
+          "points": 216,
+          "commentaires": 182,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
           "titre": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
           "lien": "https://github.com/RiccardoSottini/AffrescoUI",
           "discussion": "https://news.ycombinator.com/item?id=50677861",
-          "points": 133,
-          "commentaires": 94,
+          "points": 150,
+          "commentaires": 109,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
         {
-          "titre": "AI on brink of making online security useless, mathematicians fear",
-          "lien": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-          "discussion": "https://news.ycombinator.com/item?id=50665488",
-          "points": 120,
-          "commentaires": 165,
-          "date": "2026-11-27",
+          "titre": "TCP/IP over the air with LinHT",
+          "lien": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+          "discussion": "https://news.ycombinator.com/item?id=50687515",
+          "points": 102,
+          "commentaires": 17,
+          "date": "2026-11-29",
           "source": "Hacker News"
         },
         {
-          "titre": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "lien": "https://github.com/skeeto/prospero",
-          "discussion": "https://news.ycombinator.com/item?id=50671275",
-          "points": 87,
-          "commentaires": 38,
-          "date": "2026-11-27",
+          "titre": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "lien": "https://pequalnp.com/pnp",
+          "discussion": "https://news.ycombinator.com/item?id=50687817",
+          "points": 94,
+          "commentaires": 88,
+          "date": "2026-11-29",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "GPT-6 Astra sabotages AI safety efforts",
+          "lien": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+          "discussion": "https://news.ycombinator.com/item?id=50708911",
+          "points": 89,
+          "commentaires": 36,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
           "titre": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
           "lien": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
           "discussion": "https://news.ycombinator.com/item?id=50681538",
-          "points": 71,
-          "commentaires": 16,
+          "points": 78,
+          "commentaires": 19,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
@@ -147,8 +134,8 @@
           "titre": "If AI takes every job who will buy things?",
           "lien": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
           "discussion": "https://news.ycombinator.com/item?id=50679023",
-          "points": 62,
-          "commentaires": 170,
+          "points": 67,
+          "commentaires": 186,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
@@ -156,135 +143,99 @@
           "titre": "AI Isn't That Dangerous",
           "lien": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
           "discussion": "https://news.ycombinator.com/item?id=50678186",
-          "points": 59,
-          "commentaires": 75,
+          "points": 60,
+          "commentaires": 78,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
         {
-          "titre": "AI agents now control part of DeepMind's compute for Gemini experiments",
-          "lien": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-          "discussion": "https://news.ycombinator.com/item?id=50661218",
-          "points": 56,
-          "commentaires": 28,
-          "date": "2026-11-27",
+          "titre": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+          "lien": "https://gomodel.enterpilot.io/",
+          "discussion": "https://news.ycombinator.com/item?id=50715415",
+          "points": 57,
+          "commentaires": 31,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
-          "titre": "New York bans AI toys, including those using internet to talk to children",
-          "lien": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-          "discussion": "https://news.ycombinator.com/item?id=50644909",
-          "points": 56,
-          "commentaires": 14,
-          "date": "2026-11-25",
+          "titre": "Compare AI models side by side in a spreadsheet format",
+          "lien": "https://gentable.ai/",
+          "discussion": "https://news.ycombinator.com/item?id=50703208",
+          "points": 50,
+          "commentaires": 12,
+          "date": "2026-11-30",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Anthropic is pausing the release of advanced AI models to improve safety",
+          "lien": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+          "discussion": "https://news.ycombinator.com/item?id=50702803",
+          "points": 50,
+          "commentaires": 2,
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
           "titre": "The AI-designed USB-C LTE Modem is built, and it makes calls",
           "lien": "https://koppar.ai/blog/lte-modem-bring-up/",
           "discussion": "https://news.ycombinator.com/item?id=50677822",
-          "points": 47,
-          "commentaires": 38,
+          "points": 48,
+          "commentaires": 41,
           "date": "2026-11-28",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Hackers breach US Air Force flagship Cloud One computing platform",
-          "lien": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
-          "discussion": "https://news.ycombinator.com/item?id=50665811",
-          "points": 45,
-          "commentaires": 5,
-          "date": "2026-11-27",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Top-cited AI scientists at four US companies compared",
-          "lien": "https://topcitedscientists.com/figures/ai-at-four-us-companies/",
-          "discussion": "https://news.ycombinator.com/item?id=50658910",
-          "points": 44,
-          "commentaires": 25,
-          "date": "2026-11-26",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "AI labs sitting on 'bombshell' revelations, experts warn",
-          "lien": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "discussion": "https://news.ycombinator.com/item?id=50675303",
-          "points": 40,
-          "commentaires": 1,
-          "date": "2026-11-28",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "New AI research suggests AI bubble bursting and to expect major market collapse",
-          "lien": "https://www.london.edu/think/ai-bubble-about-to-burst",
-          "discussion": "https://news.ycombinator.com/item?id=50662153",
-          "points": 39,
-          "commentaires": 26,
-          "date": "2026-11-27",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Banks look to dump AI debt",
-          "lien": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-          "discussion": "https://news.ycombinator.com/item?id=50671559",
-          "points": 39,
-          "commentaires": 6,
-          "date": "2026-11-27",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "'AI' might be the end of our careers",
-          "lien": "https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/",
-          "discussion": "https://news.ycombinator.com/item?id=50657452",
-          "points": 36,
-          "commentaires": 46,
-          "date": "2026-11-26",
           "source": "Hacker News"
         },
         {
           "titre": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
           "lien": "https://news.ycombinator.com/item?id=50685061",
           "discussion": "https://news.ycombinator.com/item?id=50685061",
-          "points": 36,
-          "commentaires": 45,
+          "points": 45,
+          "commentaires": 69,
           "date": "2026-11-29",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "AI labs sitting on 'bombshell' revelations, experts warn",
+          "lien": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+          "discussion": "https://news.ycombinator.com/item?id=50675303",
+          "points": 44,
+          "commentaires": 1,
+          "date": "2026-11-28",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+          "lien": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+          "discussion": "https://news.ycombinator.com/item?id=50718594",
+          "points": 37,
+          "commentaires": 7,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
           "titre": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
           "lien": "https://fleetlayer.ai/",
           "discussion": "https://news.ycombinator.com/item?id=50675831",
-          "points": 34,
-          "commentaires": 21,
+          "points": 35,
+          "commentaires": 31,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
         {
-          "titre": "Synthetic fuel from sunlight, water and air",
-          "lien": "https://blog.terraformindustries.com/2026/11/24/terraform-industries-activates-muroc-desert-test-site/",
-          "discussion": "https://news.ycombinator.com/item?id=50669684",
-          "points": 32,
-          "commentaires": 18,
-          "date": "2026-11-27",
+          "titre": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+          "lien": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+          "discussion": "https://news.ycombinator.com/item?id=50706892",
+          "points": 34,
+          "commentaires": 6,
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
-          "titre": "Crowdsourcing AI Agents to Solve P Equals NP",
-          "lien": "https://pequalnp.com/pnp",
-          "discussion": "https://news.ycombinator.com/item?id=50687817",
-          "points": 32,
-          "commentaires": 17,
+          "titre": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+          "lien": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+          "discussion": "https://news.ycombinator.com/item?id=50684534",
+          "points": 30,
+          "commentaires": 10,
           "date": "2026-11-29",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Poland to create no-fly zone at border after repeated airspace violations",
-          "lien": "https://www.france24.com/en/poland-says-will-create-no-fly-zone-at-ukraine-border-after-repeated-airspace-violations",
-          "discussion": "https://news.ycombinator.com/item?id=50658549",
-          "points": 32,
-          "commentaires": 9,
-          "date": "2026-11-26",
           "source": "Hacker News"
         },
         {
@@ -297,108 +248,168 @@
           "source": "Hacker News"
         },
         {
-          "titre": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-          "lien": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-          "discussion": "https://news.ycombinator.com/item?id=50684534",
+          "titre": "Learning Smalltalk with AI after reading a 1981 paper",
+          "lien": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+          "discussion": "https://news.ycombinator.com/item?id=50684898",
           "points": 28,
-          "commentaires": 8,
+          "commentaires": 4,
           "date": "2026-11-29",
           "source": "Hacker News"
         },
         {
-          "titre": "Ask HN: Where is all the amazing AI-generated software?",
-          "lien": "https://news.ycombinator.com/item?id=50643767",
-          "discussion": "https://news.ycombinator.com/item?id=50643767",
-          "points": 27,
-          "commentaires": 65,
-          "date": "2026-11-25",
+          "titre": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+          "lien": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+          "discussion": "https://news.ycombinator.com/item?id=50701614",
+          "points": 26,
+          "commentaires": 8,
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
-          "titre": "Z.ai clarifies GLM-5.5 has not been delayed, scheduled for December launch",
-          "lien": "https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/",
-          "discussion": "https://news.ycombinator.com/item?id=50657724",
-          "points": 27,
+          "titre": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+          "lien": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+          "discussion": "https://news.ycombinator.com/item?id=50688743",
+          "points": 26,
+          "commentaires": 5,
+          "date": "2026-11-29",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Tim Bray: Can AI Be Made Ethical?",
+          "lien": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+          "discussion": "https://news.ycombinator.com/item?id=50693970",
+          "points": 25,
           "commentaires": 4,
-          "date": "2026-11-26",
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
-          "titre": "The US Government Is Under AI Cyberattack",
-          "lien": "https://www.forbes.com/sites/the-wiretap/2026/11/25/us-government-under-ai-cyberattack",
-          "discussion": "https://news.ycombinator.com/item?id=50660004",
+          "titre": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+          "lien": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+          "discussion": "https://news.ycombinator.com/item?id=50721170",
           "points": 24,
-          "commentaires": 3,
-          "date": "2026-11-26",
+          "commentaires": 1,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
-          "titre": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-          "lien": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
-          "discussion": "https://news.ycombinator.com/item?id=50667664",
+          "titre": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+          "lien": "https://books.opendb.app/",
+          "discussion": "https://news.ycombinator.com/item?id=50699148",
           "points": 23,
-          "commentaires": 11,
-          "date": "2026-11-27",
+          "commentaires": 8,
+          "date": "2026-11-30",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "AI wiki clones are hurting your favourite wiki",
+          "lien": "https://wiki.arenatech.dev/ai-wiki-clones/",
+          "discussion": "https://news.ycombinator.com/item?id=50686027",
+          "points": 23,
+          "commentaires": 5,
+          "date": "2026-11-29",
           "source": "Hacker News"
         },
         {
           "titre": "GTA 6: The AI race to clone the biggest video game for PC",
           "lien": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
           "discussion": "https://news.ycombinator.com/item?id=50676233",
-          "points": 21,
-          "commentaires": 16,
+          "points": 22,
+          "commentaires": 18,
           "date": "2026-11-28",
           "source": "Hacker News"
         },
         {
-          "titre": "Dungeons and Dragons maker will pass AI settlement money to authors",
-          "lien": "https://www.seattletimes.com/business/dungeons-dragons-maker-will-pass-ai-settlement-money-to-authors/",
-          "discussion": "https://news.ycombinator.com/item?id=50669073",
-          "points": 21,
-          "commentaires": 4,
-          "date": "2026-11-27",
+          "titre": "Get in losers, we're building AI",
+          "lien": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
+          "discussion": "https://news.ycombinator.com/item?id=50712711",
+          "points": 22,
+          "commentaires": 12,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
-          "titre": "Pizza history: AI agent's cardless purchase is a first for UK",
-          "lien": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-          "discussion": "https://news.ycombinator.com/item?id=50665732",
+          "titre": "How to dehumanize AI chatbots",
+          "lien": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+          "discussion": "https://news.ycombinator.com/item?id=50721908",
           "points": 20,
-          "commentaires": 45,
-          "date": "2026-11-27",
+          "commentaires": 47,
+          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
-          "titre": "When the Air Force Needed a Supercomputer, They Built It Out of PS3 Consoles",
-          "lien": "https://www.warhistoryonline.com/war-articles/ps3-supercomputer.html",
-          "discussion": "https://news.ycombinator.com/item?id=50646073",
-          "points": 19,
-          "commentaires": 8,
-          "date": "2026-11-25",
+          "titre": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
+          "lien": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
+          "discussion": "https://news.ycombinator.com/item?id=50706243",
+          "points": 20,
+          "commentaires": 11,
+          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
-          "titre": "Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"",
-          "lien": "https://www.phoronix.com/news/Linus-Torvalds-EXT4-AI-Big",
-          "discussion": "https://news.ycombinator.com/item?id=50662164",
+          "titre": "Eve's Revenge: What If AI Breaks RSA?",
+          "lien": "https://niyikiza.com/posts/eves-revenge/",
+          "discussion": "https://news.ycombinator.com/item?id=50694072",
+          "points": 20,
+          "commentaires": 6,
+          "date": "2026-11-30",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+          "lien": "https://www.nature.com/articles/d41586-026-03875-6",
+          "discussion": "https://news.ycombinator.com/item?id=50675878",
           "points": 18,
-          "commentaires": 0,
-          "date": "2026-11-27",
+          "commentaires": 6,
+          "date": "2026-11-28",
           "source": "Hacker News"
         },
         {
-          "titre": "How can people make money as AI replaces intellectual jobs?",
-          "lien": "https://news.ycombinator.com/item?id=50651911",
-          "discussion": "https://news.ycombinator.com/item?id=50651911",
+          "titre": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+          "lien": "https://ntlddata.com/applications/applicant/vercel-inc",
+          "discussion": "https://news.ycombinator.com/item?id=50690834",
           "points": 17,
-          "commentaires": 10,
-          "date": "2026-11-26",
+          "commentaires": 5,
+          "date": "2026-11-29",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+          "lien": "https://localbakery.co",
+          "discussion": "https://news.ycombinator.com/item?id=50701055",
+          "points": 17,
+          "commentaires": 3,
+          "date": "2026-11-30",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Advertisement urging end of US Military aid to Israel dropped by NBC",
+          "lien": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+          "discussion": "https://news.ycombinator.com/item?id=50690609",
+          "points": 17,
+          "commentaires": 1,
+          "date": "2026-11-29",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+          "lien": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+          "discussion": "https://news.ycombinator.com/item?id=50708067",
+          "points": 16,
+          "commentaires": 5,
+          "date": "2026-11-30",
           "source": "Hacker News"
         }
       ]
     }
   },
-  "erreurs": [],
+  "erreurs": [
+    "arXiv « Fiabilité & hallucinations IA » : HTTPError — HTTP Error 403: Forbidden",
+    "arXiv « Vérification & provenance » : HTTPError — HTTP Error 403: Forbidden",
+    "arXiv « Quantique — matériel » : HTTPError — HTTP Error 403: Forbidden",
+    "arXiv « Quantique — algorithmes » : HTTPError — HTTP Error 403: Forbidden",
+    "arXiv « Audit & intégrité logicielle » : HTTPError — HTTP Error 403: Forbidden"
+  ],
   "compte": {
     "Fiabilité & hallucinations IA": 0,
     "Vérification & provenance": 0,
