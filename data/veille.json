@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-04T06:18:27",
+  "genere_le": "2026-12-05T14:40:46",
   "fenetre_jours": 4,
   "sources": [
     "arXiv API (export.arxiv.org)",
@@ -248,78 +248,6 @@
             "Chiara Picardi"
           ],
           "source": "arXiv"
-        },
-        {
-          "titre": "Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation",
-          "resume": "Large language models (LLMs) can help instructors quickly draft programming assignments, but it can be challenging to ensure that these assignments are fully aligned with course goals, course-specific software, and programming patterns. This is especially true when instructors use pedagogical libraries or teaspoon lang",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.02668v1",
-          "auteurs": [
-            "Rahad Arman Nabid",
-            "Jeni Sorathiya",
-            "Stephen MacNeil"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought",
-          "resume": "Visually grounded Chain-of-Thought (CoT) grounds the intermediate reasoning steps of Vision-Language Models (VLMs) in visual evidence to advance Visual Question Answering (VQA). However, current approaches focus on either tight step-evidence binding structure or actionable evidence acquisition, failing to integrate the",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.01797v1",
-          "auteurs": [
-            "Xiping Li",
-            "Jianghong Ma"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Towards LLM-KG Symbiosis for Reducing Factual Hallucinations",
-          "resume": "The widespread adoption of Large Language Models (LLMs) has increased concerns about hallucinations, i.e., the generation of incorrect or nonsensical claims. While popular approaches to reduce hallucinations (e.g., RAG) are promising, they still suffer from intrinsic hallucinations and remain largely limited to closed-",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.01543v1",
-          "auteurs": [
-            "Tommaso Dolci",
-            "Milos Jovanovik",
-            "Katja Hose"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
-          "resume": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 9",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.01356v1",
-          "auteurs": [
-            "Wei Zhang",
-            "Jian Yang",
-            "Jiajun Wu",
-            "Junhang Cheng"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "ESAR: How Entropy-Based Methods can improve Hallucination Detection in LLMs",
-          "resume": "Despite their strong performance across a wide range of tasks, Large Language Models (LLMs) are prone to hallucinations, i.e., plausible-sounding but incorrect outputs. Uncertainty Quantification aims to detect hallucinations by estimating the model's uncertainty in its generation. There exists a variety of methods in ",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.01308v1",
-          "auteurs": [
-            "Jasko Miebs",
-            "Falko Baustian"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
-          "resume": "Serving-side components of LLM inference have so far targeted speed, leaving output quality to the model. We propose the Quality Checker (QC), a form of intelligent inference serving: while the large model generates, the server hands each paragraph to a checker and, depending on the verdict, continues, rewinds and rewr",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.00779v1",
-          "auteurs": [
-            "Liwei Zhang",
-            "Xinguang Xiao",
-            "Mochen Guan",
-            "ZhiMing Tong"
-          ],
-          "source": "arXiv"
         }
       ]
     },
@@ -420,82 +348,6 @@
           "auteurs": [
             "Jeremy Canale",
             "Fabien Soulis"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams",
-          "resume": "Decentralized science proposes to organize research on public blockchains, so that anyone can fund a project, inspect the rules that govern its assets, and verify its history. Such a project needs an account that can hold assets, act on its behalf and pass intact to new owners. No existing account type combines these w",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.02549v1",
-          "auteurs": [
-            "Phillip Lee",
-            "Vladimir Demidov",
-            "Manuel Meinert",
-            "Nour Karoui"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Towards Computational Robustness of Latent Diffusion Watermarking Against Removal Attacks with Adaptive Detector Access",
-          "resume": "A central security concern in watermarking AI-generated content is resistance to removal attacks. While progress has been made in protecting watermarks, defending against attackers who can adaptively query a detector remains challenging. We study latent-space watermarking for diffusion models, in which an attacker pert",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.01318v1",
-          "auteurs": [
-            "De Zhang Lee",
-            "Ee-Chien Chang"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Parse, Don't Read: Grammar-Based Monitoring and Its Limits for Tracing Untrusted Instructions in AI Agent Actions",
-          "resume": "When an AI assistant reads a document, how can we tell whether the document changed what the assistant did? A monitor that flags every suspicious passage cannot distinguish an agent that ignored an instruction from one that acted on it. We introduce PARSE, a provenance monitor that uses grammatical structure to connect",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.00822v1",
-          "auteurs": [
-            "Asif Pinjari",
-            "Varun Talari",
-            "Dileep Kumar Salla",
-            "Chongwen Dong"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
-          "resume": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover re",
-          "date": "2026-11-30",
-          "lien": "http://arxiv.org/abs/2611.41880v1",
-          "auteurs": [
-            "Ziyuan Wang",
-            "Genliang Zhu",
-            "Xiaobo Chen",
-            "Chu Wang"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
-          "resume": "Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer. We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, evaluating policy and",
-          "date": "2026-11-30",
-          "lien": "http://arxiv.org/abs/2611.41714v1",
-          "auteurs": [
-            "Hisham Ali",
-            "Vasileios Mavroeidis",
-            "Nikolaos Pitropakis",
-            "Sana Ullah Jan"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Analytical Design of a Secure Edge--Cloud Watchlist Identification Pipeline for Road Surveillance",
-          "resume": "Motivation. Roadside cameras searching for people on a court-authorized watchlist see millions of uninvolved drivers a day, so uplink, cloud load, and wrongful stops must be held down together. Objective. We design a fail-closed edge-cloud pipeline for open-set face identification and derive how one edge threshold sets",
-          "date": "2026-11-30",
-          "lien": "http://arxiv.org/abs/2612.00106v1",
-          "auteurs": [
-            "Saad Said Alqahtany",
-            "Toqeer Ali Syed",
-            "Abdulwahid Al Abdulwahid",
-            "Ali Akarma"
           ],
           "source": "arXiv"
         }
@@ -1106,34 +958,7 @@
     "Audit & intégrité logicielle": {
       "source": "arXiv",
       "requete": "abs:\"supply chain\" AND cat:cs.SE",
-      "entrees": [
-        {
-          "titre": "A Closer Look at the Quality of NPM Dataset for Malicious Code Detection",
-          "resume": "The rapid growth of the NPM ecosystem has raised concerns over malicious packages and supply chain attacks. Numerous approaches for detecting malicious code have been proposed and evaluated on public datasets, often reporting near-perfect performance. However, continuing attack incidents motivate a closer examination o",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.00737v2",
-          "auteurs": [
-            "Xuetao Li",
-            "Yuxia Zhang",
-            "Bohan Wang",
-            "Bihuan Chen"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "SICP Industry Summit 2026-07: AI and Secure Software Development Summit",
-          "resume": "AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations. AI as part of the supply chain also increases products' attack surface. On July 8, 2026, researchers from Paderborn University, also",
-          "date": "2026-11-30",
-          "lien": "http://arxiv.org/abs/2611.41239v1",
-          "auteurs": [
-            "Anna Lena Rotthaler",
-            "Yasemin Acar",
-            "Stefanie Borchert",
-            "Simon Oberthür"
-          ],
-          "source": "arXiv"
-        }
-      ]
+      "entrees": []
     },
     "Actualité tech": {
       "source": "Hacker News",
@@ -1142,26 +967,53 @@
           "titre": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
           "lien": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
           "discussion": "https://news.ycombinator.com/item?id=50736464",
-          "points": 988,
-          "commentaires": 228,
+          "points": 1000,
+          "commentaires": 237,
           "date": "2026-12-02",
           "source": "Hacker News"
         },
         {
-          "titre": "CrowdGPT – A Collaboratively Trained AI",
-          "lien": "https://www.crowdgpt.net/",
-          "discussion": "https://news.ycombinator.com/item?id=50705136",
-          "points": 597,
-          "commentaires": 241,
-          "date": "2026-11-30",
+          "titre": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "lien": "https://an.dywa.ng/ecc.html",
+          "discussion": "https://news.ycombinator.com/item?id=50762585",
+          "points": 948,
+          "commentaires": 637,
+          "date": "2026-12-04",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "I quit big tech to build with AI",
+          "lien": "https://drawsolve.com/blog/building-with-ai",
+          "discussion": "https://news.ycombinator.com/item?id=50754860",
+          "points": 854,
+          "commentaires": 472,
+          "date": "2026-12-04",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Intellectual Debt After Generative AI",
+          "lien": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "discussion": "https://news.ycombinator.com/item?id=50757517",
+          "points": 627,
+          "commentaires": 418,
+          "date": "2026-12-04",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "lien": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "discussion": "https://news.ycombinator.com/item?id=50760520",
+          "points": 605,
+          "commentaires": 341,
+          "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
           "titre": "A fictional, and simplified, account of an AI-enabled attack",
           "lien": "https://ai-killchain.airwars.org",
           "discussion": "https://news.ycombinator.com/item?id=50742477",
-          "points": 539,
-          "commentaires": 422,
+          "points": 546,
+          "commentaires": 457,
           "date": "2026-12-03",
           "source": "Hacker News"
         },
@@ -1169,8 +1021,8 @@
           "titre": "Objections to \"AI\"",
           "lien": "https://eugenrochko.com/robots",
           "discussion": "https://news.ycombinator.com/item?id=50729515",
-          "points": 494,
-          "commentaires": 717,
+          "points": 497,
+          "commentaires": 723,
           "date": "2026-12-02",
           "source": "Hacker News"
         },
@@ -1178,7 +1030,7 @@
           "titre": "Code-driven AI illustrations are more useful than images from image models",
           "lien": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
           "discussion": "https://news.ycombinator.com/item?id=50724017",
-          "points": 464,
+          "points": 470,
           "commentaires": 201,
           "date": "2026-12-02",
           "source": "Hacker News"
@@ -1187,53 +1039,26 @@
           "titre": "The bitter lesson ate your AI factory",
           "lien": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
           "discussion": "https://news.ycombinator.com/item?id=50727922",
-          "points": 427,
-          "commentaires": 300,
+          "points": 448,
+          "commentaires": 304,
           "date": "2026-12-02",
           "source": "Hacker News"
         },
         {
-          "titre": "I quit big tech to build with AI",
-          "lien": "https://drawsolve.com/blog/building-with-ai",
-          "discussion": "https://news.ycombinator.com/item?id=50754860",
-          "points": 358,
-          "commentaires": 207,
+          "titre": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "lien": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "discussion": "https://news.ycombinator.com/item?id=50756365",
+          "points": 364,
+          "commentaires": 339,
           "date": "2026-12-04",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "AI is now smarter than me",
-          "lien": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-          "discussion": "https://news.ycombinator.com/item?id=50699176",
-          "points": 277,
-          "commentaires": 290,
-          "date": "2026-11-30",
           "source": "Hacker News"
         },
         {
           "titre": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
           "lien": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
           "discussion": "https://news.ycombinator.com/item?id=50718594",
-          "points": 269,
-          "commentaires": 233,
-          "date": "2026-12-01",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-          "lien": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-          "discussion": "https://news.ycombinator.com/item?id=50729675",
-          "points": 242,
-          "commentaires": 270,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Squashfs: Fix a lot of AI issues and AI style issues",
-          "lien": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-          "discussion": "https://news.ycombinator.com/item?id=50713966",
-          "points": 242,
-          "commentaires": 190,
+          "points": 271,
+          "commentaires": 235,
           "date": "2026-12-01",
           "source": "Hacker News"
         },
@@ -1241,27 +1066,36 @@
           "titre": "Redmond WA Police secretly implemented AI mass surveillance",
           "lien": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
           "discussion": "https://news.ycombinator.com/item?id=50752383",
-          "points": 241,
-          "commentaires": 226,
+          "points": 263,
+          "commentaires": 241,
           "date": "2026-12-03",
           "source": "Hacker News"
         },
         {
-          "titre": "No WiFi on British Airways today: SSL certificate expired",
-          "lien": "https://twitter.com/andrewjscott/status/2127358922671497266",
-          "discussion": "https://news.ycombinator.com/item?id=50703573",
-          "points": 227,
-          "commentaires": 151,
-          "date": "2026-11-30",
+          "titre": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+          "lien": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "discussion": "https://news.ycombinator.com/item?id=50729675",
+          "points": 243,
+          "commentaires": 273,
+          "date": "2026-12-02",
           "source": "Hacker News"
         },
         {
           "titre": "AI adoption is an org design problem",
           "lien": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
           "discussion": "https://news.ycombinator.com/item?id=50733215",
-          "points": 189,
-          "commentaires": 171,
+          "points": 197,
+          "commentaires": 177,
           "date": "2026-12-02",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "lien": "https://andonlabs.com/evals/mmm-bench",
+          "discussion": "https://news.ycombinator.com/item?id=50769052",
+          "points": 192,
+          "commentaires": 112,
+          "date": "2026-12-05",
           "source": "Hacker News"
         },
         {
@@ -1277,44 +1111,26 @@
           "titre": "Goldman Sachs is seeing the first signs of AI taking American jobs",
           "lien": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
           "discussion": "https://news.ycombinator.com/item?id=50749819",
-          "points": 110,
-          "commentaires": 93,
+          "points": 117,
+          "commentaires": 103,
           "date": "2026-12-03",
           "source": "Hacker News"
         },
         {
-          "titre": "GPT-6 Astra sabotages AI safety efforts",
-          "lien": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-          "discussion": "https://news.ycombinator.com/item?id=50708911",
-          "points": 89,
-          "commentaires": 36,
-          "date": "2026-12-01",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-          "lien": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-          "discussion": "https://news.ycombinator.com/item?id=50756365",
-          "points": 70,
-          "commentaires": 57,
+          "titre": "Ask HN: What non-AI products are you working on?",
+          "lien": "https://news.ycombinator.com/item?id=50760079",
+          "discussion": "https://news.ycombinator.com/item?id=50760079",
+          "points": 78,
+          "commentaires": 101,
           "date": "2026-12-04",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-          "lien": "https://gomodel.enterpilot.io/",
-          "discussion": "https://news.ycombinator.com/item?id=50715415",
-          "points": 66,
-          "commentaires": 37,
-          "date": "2026-12-01",
           "source": "Hacker News"
         },
         {
           "titre": "Sanders Declares a National Emergency on AI",
           "lien": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
           "discussion": "https://news.ycombinator.com/item?id=50739428",
-          "points": 57,
-          "commentaires": 46,
+          "points": 58,
+          "commentaires": 49,
           "date": "2026-12-03",
           "source": "Hacker News"
         },
@@ -1322,36 +1138,54 @@
           "titre": "Iran threatens to attack AI data centers; US residents send facility addresses",
           "lien": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
           "discussion": "https://news.ycombinator.com/item?id=50738805",
-          "points": 52,
-          "commentaires": 23,
+          "points": 55,
+          "commentaires": 24,
           "date": "2026-12-03",
           "source": "Hacker News"
         },
         {
-          "titre": "Compare AI models side by side in a spreadsheet format",
-          "lien": "https://gentable.ai/",
-          "discussion": "https://news.ycombinator.com/item?id=50703208",
-          "points": 52,
-          "commentaires": 12,
-          "date": "2026-11-30",
+          "titre": "Who is accountable for the acts of AI systems?",
+          "lien": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+          "discussion": "https://news.ycombinator.com/item?id=50765531",
+          "points": 54,
+          "commentaires": 70,
+          "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "Anthropic is pausing the release of advanced AI models to improve safety",
-          "lien": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-          "discussion": "https://news.ycombinator.com/item?id=50702803",
-          "points": 50,
-          "commentaires": 2,
-          "date": "2026-11-30",
+          "titre": "Bitcoin drops below $50k on fears AI will crack its encryption",
+          "lien": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "discussion": "https://news.ycombinator.com/item?id=50765013",
+          "points": 52,
+          "commentaires": 33,
+          "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
           "titre": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
           "lien": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
           "discussion": "https://news.ycombinator.com/item?id=50721170",
-          "points": 48,
+          "points": 49,
           "commentaires": 6,
           "date": "2026-12-01",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+          "lien": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+          "discussion": "https://news.ycombinator.com/item?id=50746648",
+          "points": 48,
+          "commentaires": 17,
+          "date": "2026-12-03",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+          "lien": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+          "discussion": "https://news.ycombinator.com/item?id=50733442",
+          "points": 48,
+          "commentaires": 16,
+          "date": "2026-12-02",
           "source": "Hacker News"
         },
         {
@@ -1364,24 +1198,6 @@
           "source": "Hacker News"
         },
         {
-          "titre": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-          "lien": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-          "discussion": "https://news.ycombinator.com/item?id=50733442",
-          "points": 47,
-          "commentaires": 16,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-          "lien": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-          "discussion": "https://news.ycombinator.com/item?id=50746648",
-          "points": 46,
-          "commentaires": 17,
-          "date": "2026-12-03",
-          "source": "Hacker News"
-        },
-        {
           "titre": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
           "lien": "https://therightsmonster.org/",
           "discussion": "https://news.ycombinator.com/item?id=50736019",
@@ -1391,12 +1207,21 @@
           "source": "Hacker News"
         },
         {
-          "titre": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-          "lien": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-          "discussion": "https://news.ycombinator.com/item?id=50706892",
-          "points": 36,
-          "commentaires": 5,
-          "date": "2026-11-30",
+          "titre": "AI Victory Conditions",
+          "lien": "https://cottageindustry.ai/p/victory-conditions",
+          "discussion": "https://news.ycombinator.com/item?id=50763235",
+          "points": 35,
+          "commentaires": 111,
+          "date": "2026-12-04",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+          "lien": "https://offlaneai.com/",
+          "discussion": "https://news.ycombinator.com/item?id=50766754",
+          "points": 34,
+          "commentaires": 18,
+          "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
@@ -1409,12 +1234,12 @@
           "source": "Hacker News"
         },
         {
-          "titre": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
-          "lien": "https://books.opendb.app/",
-          "discussion": "https://news.ycombinator.com/item?id=50699148",
-          "points": 27,
-          "commentaires": 17,
-          "date": "2026-11-30",
+          "titre": "AI may not be a bubble. But the way we're financing it might be",
+          "lien": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+          "discussion": "https://news.ycombinator.com/item?id=50766296",
+          "points": 28,
+          "commentaires": 8,
+          "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
@@ -1436,15 +1261,6 @@
           "source": "Hacker News"
         },
         {
-          "titre": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
-          "lien": "https://perfetto.dev/blog/hunting-android-memory-leaks",
-          "discussion": "https://news.ycombinator.com/item?id=50701614",
-          "points": 26,
-          "commentaires": 8,
-          "date": "2026-11-30",
-          "source": "Hacker News"
-        },
-        {
           "titre": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
           "lien": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
           "discussion": "https://news.ycombinator.com/item?id=50719346",
@@ -1454,48 +1270,57 @@
           "source": "Hacker News"
         },
         {
-          "titre": "Get in losers, we're building AI",
-          "lien": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
-          "discussion": "https://news.ycombinator.com/item?id=50712711",
-          "points": 25,
-          "commentaires": 15,
-          "date": "2026-12-01",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
-          "lien": "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
-          "discussion": "https://news.ycombinator.com/item?id=50706243",
-          "points": 21,
-          "commentaires": 11,
-          "date": "2026-11-30",
-          "source": "Hacker News"
-        },
-        {
           "titre": "Frontier AI has found a classical attack on elliptic curve discrete log",
           "lien": "https://twitter.com/drakefjustin/status/2128545577956782355",
           "discussion": "https://news.ycombinator.com/item?id=50750600",
-          "points": 21,
+          "points": 22,
           "commentaires": 9,
           "date": "2026-12-03",
           "source": "Hacker News"
         },
         {
-          "titre": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
-          "lien": "https://localbakery.co",
-          "discussion": "https://news.ycombinator.com/item?id=50701055",
+          "titre": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+          "lien": "https://turaen.com/",
+          "discussion": "https://news.ycombinator.com/item?id=50760200",
           "points": 17,
-          "commentaires": 4,
-          "date": "2026-11-30",
+          "commentaires": 3,
+          "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-          "lien": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-          "discussion": "https://news.ycombinator.com/item?id=50708067",
-          "points": 16,
-          "commentaires": 5,
-          "date": "2026-11-30",
+          "titre": "Ask HN: Will we need gyms for our brains in the age of AI?",
+          "lien": "https://news.ycombinator.com/item?id=50763837",
+          "discussion": "https://news.ycombinator.com/item?id=50763837",
+          "points": 14,
+          "commentaires": 11,
+          "date": "2026-12-04",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "You have to be disagreeable to use AI well",
+          "lien": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+          "discussion": "https://news.ycombinator.com/item?id=50730334",
+          "points": 14,
+          "commentaires": 6,
+          "date": "2026-12-02",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Ask HN: What would happen if AI companys monetize their math research?",
+          "lien": "https://news.ycombinator.com/item?id=50749677",
+          "discussion": "https://news.ycombinator.com/item?id=50749677",
+          "points": 14,
+          "commentaires": 4,
+          "date": "2026-12-03",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "US Rep. Massie: AI safety is \"about trying to maintain power\" for AI labs",
+          "lien": "https://twitter.com/RepThomasMassie/status/2128264430538621403",
+          "discussion": "https://news.ycombinator.com/item?id=50743845",
+          "points": 13,
+          "commentaires": 1,
+          "date": "2026-12-03",
           "source": "Hacker News"
         }
       ]
@@ -1503,11 +1328,11 @@
   },
   "erreurs": [],
   "compte": {
-    "Fiabilité & hallucinations IA": 25,
-    "Vérification & provenance": 14,
+    "Fiabilité & hallucinations IA": 19,
+    "Vérification & provenance": 8,
     "Quantique — matériel": 25,
     "Quantique — algorithmes": 25,
-    "Audit & intégrité logicielle": 2,
+    "Audit & intégrité logicielle": 0,
     "Actualité tech": 40
   }
 }
