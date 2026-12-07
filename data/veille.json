@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-05T14:40:46",
+  "genere_le": "2026-12-07T17:29:51",
   "fenetre_jours": 4,
   "sources": [
     "arXiv API (export.arxiv.org)",
@@ -12,21 +12,21 @@
       "requete": "abs:\"hallucination\" AND (cat:cs.CL OR cat:cs.AI)",
       "entrees": [
         {
-          "titre": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-          "resume": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model sel",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06243v1",
+          "titre": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+          "resume": "Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency,",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07587v1",
           "auteurs": [
-            "Mohit Singh Chauhan",
-            "Dylan Bouchard"
+            "Yiting Liu",
+            "Zhi-Hong Deng"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "On the use and limitations of large language models in historical scholarship",
-          "resume": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06215v1",
+          "titre": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
+          "resume": "How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality. W",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07324v1",
           "auteurs": [
             "Holle Meding",
             "Aurel Daugs"
@@ -34,218 +34,54 @@
           "source": "arXiv"
         },
         {
-          "titre": "Resume optimization with large language models disrupts candidate rankings in recruitment",
-          "resume": "Job applicants can now use generative AI to tailor their resumes to any posting, while employers increasingly screen applicants with automated similarity scores. If many applicants optimize for the same posting, what remains of the information that sets them apart? Earlier work has studied aggregate hiring outcomes, fa",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05930v1",
+          "titre": "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
+          "resume": "Large language model (LLM) agents that serve the same user across sessions rely on persistent memory, built through a pipeline in which extraction writes memory entries, update revises them, and question answering retrieves them to respond. This pipeline is vulnerable to memory hallucination at the extraction stage, wh",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06943v1",
           "auteurs": [
-            "Marzio Di Vece",
-            "Fosca Giannotti",
-            "Dino Pedreschi",
-            "Luca Pappalardo"
+            "Zepeng Bao",
+            "Tao Ruan",
+            "Sheng Yan",
+            "Luowen Liu"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Generation of Cryptography Algorithms Using AI Agents",
-          "resume": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05468v1",
+          "titre": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+          "resume": "LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing methods typically use LLMs to propose candidates, initialize the search, or provide preferences, but rarely validate or cal",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06880v1",
           "auteurs": [
-            "Ashish Kundu",
-            "Ramana Kompella"
+            "Mingyuan Hou",
+            "Qiaozhu Zhai",
+            "Wenkai Zhang",
+            "Yuhang Zhu"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "SparseCheck: Sublinear Verification and Targeted Repair for Long Language-Model Reasoning Traces",
-          "resume": "Long reasoning traces are expensive to verify step by step, yet a failed solution often contains only a few faulty transitions. We introduce SparseCheck, an inference-time algorithm for this sparse-error regime. It queries a black-box interval verifier, splits only intervals judged to contain an error, and regenerates ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05417v1",
+          "titre": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
+          "resume": "Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective alternative, while they frequently suffer from inadequate schema grounding, leading to incor",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06867v1",
           "auteurs": [
-            "Huan Li",
-            "Kaige Song",
-            "Ming Wang",
-            "Sijia Song"
+            "Qin Wang",
+            "Youhuan Li",
+            "Zihui Si",
+            "Quanqing Xu"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training",
-          "resume": "Incremental text streams from real-time applications such as streaming automatic speech recognition (ASR), translation, and live writing assistants frequently suffer from compounding corruptions, including formatting omissions, casing errors, and diverse typographical or acoustic noise. Prior streaming post-processing ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05245v1",
+          "titre": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+          "resume": "Reinforcement learning with verifiable rewards (RLVR) has achieved impressive benchmark gains in multimodal large language models (MLLMs), yet whether these improvements reflect genuine visual grounding remains unclear. We investigate this through Blind RL, which removes visual inputs during training but restores them ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06700v1",
           "auteurs": [
-            "Khanh Le",
-            "Kiet Anh Hoang",
-            "Bao Nguyen",
-            "Duy Vo"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-          "resume": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.04936v1",
-          "auteurs": [
-            "Xiaohe Bo",
-            "Ruifeng Hu",
-            "Jianxun Lian",
-            "Haotian Li"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
-          "resume": "On-policy self-distillation (OPSD) has recently emerged as a popular post-training method for large language models (LLMs). However, when applied directly to thinking models with long chain-of-thought reasoning, it exhibits several critical issues, particularly performance degradation, reference hallucination, and supp",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.04920v1",
-          "auteurs": [
-            "Ruijie Wang",
-            "Bowen Fan",
-            "Tarcisio Mendes de Farias",
-            "Ana-Claudia Sima"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding",
-          "resume": "Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidenc",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.04816v1",
-          "auteurs": [
-            "Zhihang Chen",
-            "Di Wen",
-            "Wenhao Guo",
-            "Haiwen Sun"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Beyond the Current Prediction: Tracking Decoding Trajectories for Object Hallucination Detection in LVLMs",
-          "resume": "Large vision-language models (LVLMs) can confidently generate objects that are plausible under the generated context but absent from the image. Since LVLMs generate text token by token, the text that has already been generated can affect which object appears next. A hallucinated object can therefore follow naturally fr",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.04714v1",
-          "auteurs": [
-            "Wenjie Zhao",
-            "Jia Li",
-            "Ruiyu Mao",
-            "Yunhui Guo"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "When Text Lies, Patches Don't: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs",
-          "resume": "While Multimodal Large Language Models (MLLMs) exhibit remarkable capabilities, they remain prone to hallucinating nonexistent objects when describing visual scenes. A natural approach to detect such hallucinations is to inspect intermediate hidden states via representation lenses to verify whether a generated object i",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.04517v1",
-          "auteurs": [
-            "Davide Bucciarelli",
-            "Chongzhe Zhang",
-            "Driton Salihu",
-            "Marcella Cornia"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
-          "resume": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requir",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03803v1",
-          "auteurs": [
-            "Han Wu",
-            "Hongyu Chen",
-            "Hongyan Zhang"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
-          "resume": "Autonomous multi-agent debate offers a scalable way to harness the interplay between collective and individual intelligence, however, its effectiveness mainly relies on when to terminate. Existing fixed-round, judge-based, and consensus-based methods overlook problem difficulty, incur additional cost and bias, or mista",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03780v1",
-          "auteurs": [
-            "Chuyi Kong",
-            "Wenya Xie",
-            "Yiming Wu",
-            "Wei Gao"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
-          "resume": "Agricultural decisions such as variety selection, fertilizer dosing, and scheme eligibility directly affect farmers' yields and livelihoods. Farmers increasingly turn to LLM-based assistants for these high-stakes decisions. However, these systems are stochastic, prone to hallucinations, and provide no claim-level prove",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03395v1",
-          "auteurs": [
-            "Pranav Dhiran",
-            "Venkatesan Nadimuthu",
-            "Vedant Maheshwari",
-            "Raviteja Bommireddy"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation",
-          "resume": "The sparse and asynchronous nature of event streams makes dense annotation difficult, leading to a persistent shortage of labeled data for supervised event segmentation. Event-Mask-Annotation-Free (EMAF) learning offers a promising alternative, yet existing methods either reconstruct pseudo-images or transfer knowledge",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03261v1",
-          "auteurs": [
-            "Zongze Wu",
-            "Chao Qu",
-            "Jingyuan Zhang",
-            "Baofeng Jia"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
-          "resume": "Video understanding is a fundamental capability of video large language models (Video-LLMs), yet existing benchmarks largely rely on videos consistent with real-world knowledge, making it difficult to distinguish genuine visual understanding from reliance on memorized knowledge. Recent efforts have explored counterfact",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03202v1",
-          "auteurs": [
-            "Haozhe Zhang",
-            "Yibo Luo",
-            "Mingda Chen"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D",
-          "resume": "Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors. Over long autoregressive roll-outs, these hallucinations compound and cause the generated video to drift away from the actual environment. A simultaneous third-person exocent",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03175v1",
-          "auteurs": [
-            "Yunyi Chen",
-            "Yang Gao",
-            "Wuyang Li",
-            "Yu-Cheng Chou"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
-          "resume": "Large language models often hallucinate, producing fluent yet incorrect answers rather than acknowledging uncertainty. A large body of prior work mitigates this problem by improving model capability and factual grounding, incorporating external evidence, and encouraging abstention under uncertainty. Despite these effor",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03002v1",
-          "auteurs": [
-            "Vy Nguyen",
-            "Ziqi Xu",
-            "Jeffrey Chan",
-            "Estrid He"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
-          "resume": "When language-model agents can modify databases, hallucinations manifest as erroneous actions. Untuned, Aya Expanse 32B solves 14.5% of τ 2-bench's customer-service test tasks, and 95% of its conversations invoke an unavailable tool, fabricate an argument or repeat a failed call. We present ReAgent, a closed loop in wh",
-          "date": "2026-12-01",
-          "lien": "http://arxiv.org/abs/2612.02795v1",
-          "auteurs": [
-            "Charlie Galvin",
-            "Katie Kitchen",
-            "Chiara Picardi"
+            "Quanlin Chen",
+            "Kun Xiang",
+            "Terry Jingchen Zhang",
+            "Bokai Zhou"
           ],
           "source": "arXiv"
         }
@@ -256,98 +92,53 @@
       "requete": "(abs:\"provenance\" OR abs:\"watermark\" OR abs:\"attestation\") AND cat:cs.CR",
       "entrees": [
         {
-          "titre": "SPARQ: Post-Quantum Location-Attested Spectrum Access with Bilateral Privacy for Database-Driven Cognitive Radio Networks",
-          "resume": "Database-driven cognitive radio networks (DB-CRNs) open licensed bands to secondary users (SUs) under the control of certified spectrum databases. The location and device data that each SU must report let the database track and profile it. The reported position is also asserted by the device, so a false report can obta",
+          "titre": "Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences",
+          "resume": "The need for model-level ownership verification grows as checkpoints are fine-tuned, distilled, and republished beyond their provider's control. For vision-language models such as Contrastive Language-Image Pretraining (CLIP), existing watermarks do not directly match their prompt-conditioned similarity interface, sinc",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07253v1",
+          "auteurs": [
+            "Akshit Jindal",
+            "Saket Anand",
+            "Chetan Arora",
+            "Vikram Goyal"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits",
+          "resume": "The development of customized image generation enhances the controllability and applicability of AIGC, but it also increases security risks, particularly unauthorized identity synthesis threatening portrait rights. To protect portrait rights, embedding-based data-side watermarking for AI-generated images enables refere",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06762v1",
+          "auteurs": [
+            "Xincheng Wang",
+            "Jun Jia",
+            "Hanchi Sun",
+            "Wei Sun"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Beyond Signature Speed:Post-Quantum Attestation for Large-Scale PLC Deployments",
+          "resume": "Programmable logic controllers (PLCs) often remain in service for decades, which complicates the migration from quantum-vulnerable signatures. We present a controller-mediated post-quantum attestation system for OpenPLC and evaluate how protocol security, signature performance, state management, and concurrency affect ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06716v1",
+          "auteurs": [
+            "Rishabh Das",
+            "Gerald Agendia",
+            "Jibriel Adjei"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Aggregate Hash-Based Signatures via Deterministic QUASI",
+          "resume": "We present deterministic constructions of QUASI, a hash-based, post-quantum aggregate signature primitive over pre-validated statements. Surprisingly, each party can authenticate as few as one byte while a group attests to the whole input statement. Combining error-correcting codes with deterministic coordinate assignm",
           "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05999v1",
+          "lien": "http://arxiv.org/abs/2612.06526v1",
           "auteurs": [
-            "Saleh Darzi",
-            "Gökcan Cantali",
-            "Dina Abdelhadi",
-            "Attila Altay Yavuz"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems",
-          "resume": "Enterprise AI applications often require connecting information that is distributed across multiple confidential documents to third-party AI systems. To mitigate privacy and security risks, we advocate trusted execution environments (TEEs) for protecting this knowledge during Agentic AI processing, but TEEs come with m",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05915v1",
-          "auteurs": [
-            "Yusen Fan",
-            "Bharadwaj Veeravalli",
-            "Bharath Ramesh"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Native Evasion Is Not Removal: Recovery-Aware Evaluation and Pathway-Restricted Regeneration for Latent Watermarks",
-          "resume": "Diffusion models can hide a watermark in the random noise from which an image is generated. Attacks that try to remove it are usually judged by one question: does the provider's standard detector still find it? We show that this overstates removal. A verifier can re-run its test in a few cheap ways: invert the image wi",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05397v1",
-          "auteurs": [
-            "Hon Ming Yam",
-            "Chun Pong Lau"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "SoK: Who Guarantees Uniqueness? Provenance and Trust Placement in Biometric Deduplication",
-          "resume": "Biometric identity systems compare new enrolments against existing records to support the claim that each person holds at most one credential or entitlement. This process, called deduplication, depends on both the matching method and the set of people represented in the database being searched, or gallery. Evaluating t",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05276v1",
-          "auteurs": [
-            "Zibin Lin",
-            "Taotao Wang",
-            "Shengli Zhang",
-            "Xiaoxiao Wu"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Bit Accuracy is not Enough: Revisiting User Capacity of Multi-bit Watermarks",
-          "resume": "As generative AI systems become widely used, reliable identity attribution is increasingly important for protecting dataset copyright, safeguarding model ownership, and tracing AI-generated content. Multi-bit watermarks provide a practical mechanism for these purposes by embedding identity-bearing watermark payloads in",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05028v1",
-          "auteurs": [
-            "Xiao Ren",
-            "Zhikun Zhang",
-            "Linkang Du",
-            "Yunjun Gao"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
-          "resume": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We i",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.04847v1",
-          "auteurs": [
-            "Mukesh Mani Tripathi",
-            "Damodar Dhital",
-            "Himal Aryal"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "A Post-Centric Authenticity Verification System for Countering Misinformation on Social Media",
-          "resume": "Social networking services (SNSs) provide useful information. Malicious users can misrepresent who posted content by reposting or modifying existing material or by creating fake content. For example, it can be difficult to tell whether content about a public figure was posted from that person's own account. We propose ",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03561v1",
-          "auteurs": [
-            "Kazumasa Omote",
-            "Masahiro Mimura"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
-          "resume": "Autonomous coding agents connected via the Model Context Protocol (MCP) routinely spawn shells, run test suites, edit configuration files, and open network sockets, making normal software engineering look like post-exploitation activity to Endpoint Detection and Response (EDR) tools. We formalize Living-off-the-Agent (",
-          "date": "2026-12-02",
-          "lien": "http://arxiv.org/abs/2612.03557v1",
-          "auteurs": [
-            "Jeremy Canale",
-            "Fabien Soulis"
+            "Maksym Ioffe",
+            "Dahlia Malkhi",
+            "Benjamin Marsh",
+            "Alejandro Ranchal-Pedrosa"
           ],
           "source": "arXiv"
         }
@@ -358,295 +149,307 @@
       "requete": "cat:quant-ph AND (abs:\"qubit\" OR abs:\"photonic\")",
       "entrees": [
         {
-          "titre": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-          "resume": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the i",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06309v1",
+          "titre": "Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K",
+          "resume": "Superconducting nanowire single-photon detectors (SNSPDs) offer near-unity system detection efficiency, nanosecond reset times, picosecond timing jitter, and ultralow dark-count rates, but their few-kelvin operation demands cryogenics that dominate system size, weight, and power. Higher-transition-temperature supercond",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07899v1",
           "auteurs": [
-            "Ryo Sakai",
-            "Kohei Suzuki"
+            "Aswini K. Pattanayak",
+            "Jagi Rout",
+            "Ethan G. Arnault",
+            "Sathwik Bharadwaj"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-          "resume": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preservi",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06305v1",
+          "titre": "Photon measurement-basis controlled spin-squeezing in superradiant decay",
+          "resume": "We introduce a protocol to conditionally control entanglement and spin-squeezing in a set of N inverted two-level emitters, decaying via a single photon mode. This is achieved by solely controlling the measurement basis of the emitted photon field, assisted by a classical co-processor. We demonstrate that both the amou",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07883v1",
           "auteurs": [
-            "Ryo Sakai",
-            "Yu Yamashiro"
+            "Pedro Rosario",
+            "Nico S. Bassler",
+            "Philippe Wilhelm Courteille",
+            "Romain Bachelard"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Universality of Entanglement Purification",
-          "resume": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justifie",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06288v1",
+          "titre": "Three-Wave-Mixing Kinetic-Inductance Traveling-Wave Parametric Amplifier with Integrated Diplexers and Bias Tees",
+          "resume": "Kinetic-inductance traveling-wave parametric amplifiers (KI-TWPAs) enable broadband, near-quantum-limited amplification of microwave signals. However, three-wave-mixing operation requires a strong pump tone and an additional dc bias, typically combined with the signal using off-chip diplexers and bias tees, limiting pe",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07832v1",
           "auteurs": [
-            "Allen Zang",
-            "Xinan Chen",
-            "Eric Chitambar",
-            "Martin Suchara"
+            "Linus Hektor",
+            "Thomas Descamps",
+            "Vittorio Buccheri",
+            "Robert Rehammar"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
-          "resume": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06277v1",
+          "titre": "Towards Real-World Solutions: QSVM with NSGA-II Feature Map Search for Imbalanced Classification",
+          "resume": "We assess whether quantum models can be a practical choice for imbalanced datasets where good minority class performance is required. The proposed pipeline uses a multi-objective genetic search (NSGA-II) to discover compact feature maps under fixed qubit and depth budgets and pre-computes Gram matrices on GPU for effic",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07788v1",
           "auteurs": [
-            "Habitamu Y. Walelign",
-            "Lokendra S. Dhami",
-            "John M. Nichol"
+            "Jay Patel",
+            "Yaqi Han",
+            "Erin Li",
+            "Jamal Kawach"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Sampling from Pauli Representations of Quantum States",
-          "resume": "Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical representation of the quantum state can still produce accurate sampl",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06260v1",
+          "titre": "Magnon squeezing enabled by dynamically unstable magnon-photon interaction",
+          "resume": "In cavity magnonics, ferromagnetic magnons interact strongly and linearly with resonant microwave photons. Here, we show that aligning the cavity and bias magnetic fields parallel to each other unlocks a qualitatively different regime, in which the magnon-photon interaction is intrinsically nonlinear. We first focus on",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07620v1",
           "auteurs": [
-            "Michele Minervini",
-            "Josh Goldman",
-            "Mark M. Wilde",
-            "Zoë Holmes"
+            "Barbara Tabea Meese",
+            "Carlos Gonzalez-Ballestero"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Interpretability in Quantum Machine Learning",
-          "resume": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Un",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06245v1",
+          "titre": "Learned Feature Insertion for Quantum Circuits",
+          "resume": "A classical multilayer perceptron (MLP) was trained across synthetic classification tasks to propose quantum data encoding circuits. At each step, the MLP used feature descriptors and a summary of the partial circuit to sample an unused feature, an encoding block, a placement, and discrete rotation weights. Class proba",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07554v1",
           "auteurs": [
-            "Michael Montgomery",
-            "Sonika Johri"
+            "Cecilia Silva da Costa Botelho"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
-          "resume": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that a",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06205v1",
+          "titre": "Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic",
+          "resume": "Quantum sensing now operates in living systems. Quantum magnetometers record brain activity in the clinic, and hyperpolarized magnetic resonance imaging (MRI) maps tumor metabolism in patients. Within the past two years, a genetically encoded spin qubit has been driven coherently in cooled human cells, and radio waves ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07508v1",
           "auteurs": [
-            "Sridhar Prabhu",
-            "Saeed A. Khan",
-            "Mandar M. Sohoni",
-            "Ishaan Kannan"
+            "Issam A. Awad",
+            "Warwick P. Bowen",
+            "Robijn F. Bruinsma",
+            "Dominik B. Bucher"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Exploiting system geometry and spatial Markovianity to simulate quantum circuits",
-          "resume": "Quantum systems are generally hard to simulate, but physical structure can make them tractable. Low entanglement and low magic provide two familiar routes to efficient simulation but are not the only options. Here we exploit spatial Markovianity, the ability to predict missing correlations from nearby reduced density m",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06180v1",
+          "titre": "Classical checkpoints in quantum reasoning: tight bounds on restart cost and reliability",
+          "resume": "Reasoning in several steps depends on the ability to reuse an intermediate conclusion. A lemma, once proved, serves as a premise in later deductions without its proof being repeated. Reasoning systems designed to run on quantum hardware need the same ability. Such systems are of interest because interference among comp",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07470v1",
           "auteurs": [
-            "Manuel S. Rudolph",
-            "Zoë Holmes"
+            "Andrea Gasparini",
+            "Diego Iacopetta"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware",
-          "resume": "We report an engineering case study of a randomness service that measures qubits on IBM Heron processors, conditions the readout, and seeds SP 800-90A generators with it. We follow the entropy from the qubit to the seed and state at each step what is measured, what is assumed and what it costs. IBM's record of the exec",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06168v1",
+          "titre": "From classical scattering data to Heisenberg-scaling multiparameter sensing",
+          "resume": "Wavefront shaping and quantum light can improve the precision with which target properties are inferred from scattered fields, even in complex media. Yet many sensing tasks require several properties of the same target to be estimated at once. For light-sensitive samples, this calls for optimal multiparameter scatterin",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07464v1",
           "auteurs": [
-            "Hussain Billah",
-            "Nasrullah Masud",
-            "Md Murad Hossain Sarker"
+            "Maximilian Weimar",
+            "Shuheng Liu",
+            "Jakob Hüpfl",
+            "Qiongyi He"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Constructive examples of superadditivity of classical communication via quantum error correcting codes",
-          "resume": "Entangled inputs can increase the rate of classical communication over a quantum channel, but the deterministic examples known so far require enormous systems. We propose a new construction based on quantum error correction codes. The input is tested via a quantum code, sent through a mixture of unitary errors, and rep",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06131v1",
+          "titre": "Certifying Quantum Storage in a Target Mode under Imperfect Locality",
+          "resume": "A multimode memory can return a qubit perfectly even when its target mode holds only the classical key needed to read the qubit from another mode. Erasing the key can then destroy retrieved entanglement, so disturbing the target shows only that it was necessary. We show how to test the target's quantum role at a specif",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07463v1",
           "auteurs": [
-            "Peixue Wu"
+            "Shirwan Abdullah"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Efficient optimal Clifford synthesis with global interactions",
-          "resume": "We study Clifford synthesis using free single-qubit Clifford gates and programmable all-to-all multiqubit Clifford gates, without ancillas. Building on the known worst-case-optimal upper bound of four multiqubit gates, we give complete recognition and synthesis methods for targets realizable with at most one, two, or t",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06108v1",
+          "titre": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+          "resume": "Resource estimation provides key guidance for the design of efficient fault-tolerant quantum computers. In particular, quantum attack on ECC-256 is a cryptographically-relevant widespread benchmark. Quantum low-density parity-check (qLDPC) codes allow for spatially efficient computing architectures capable of such an a",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07454v1",
           "auteurs": [
-            "Jonathan Nemirovsky",
-            "Lee Peleg",
-            "Amit Ben Kish",
-            "Yotam Shapira"
+            "Diane Zink",
+            "Louis Vignoli"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Quantum entropies violate classical entropy inequalities without entanglement",
-          "resume": "We show that there exist fully separable states whose entropy vectors cannot be approximated arbitrarily well by classical entropy vectors. We prove the separation by exhibiting a fully separable state that violates a balanced classical entropy inequality, disproving the conjecture of Cadney, Linden and Winter. One app",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06097v1",
+          "titre": "All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling",
+          "resume": "Silicon spin qubits based on industrial metal-oxide-semiconductor (MOS) processes are promising for scalable quantum computing, but controlling their spins usually requires extra structures, such as microwave antennas or micromagnets, which complicate scaling. Here we show that the gates that already define the quantum",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07449v1",
           "auteurs": [
-            "Marco Fanizza"
+            "Noah D. Johnson",
+            "Vatsal K. Bandaru",
+            "Seong Woo Oh",
+            "Shize Che"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields",
-          "resume": "We investigate momentum-resolved electron-positron pair production by an elliptically polarized weak laser field in the multiphoton regime ($γ\\gg 1$), to isolate channel by channel the intrinsic weak-field spectral features from strong-field effects in dynamically assisted two-color configurations. Using the real-time ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06054v1",
+          "titre": "End-to-End Machine Learning Method of Optimizing Quantum Circuit using ZX-Calculus",
+          "resume": "Quantum circuit optimization is essential for practical implementation of quantum algorithms on physical platforms and ZX-calculus offers a flexible language for circuit simplification through rewriting the diagram sequentially. However, circuit extraction from an arbitrary diagram remains a major obstacle to applying ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07437v1",
           "auteurs": [
-            "Obulkasim Olugh"
+            "Xue Chen",
+            "Tao Zhang",
+            "Yadong Wu",
+            "Xiaodi Li"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Improved quantum algorithm for factoring integers with Jacobi symbol",
-          "resume": "Integer factorization is a central example of the computational advantage offered by quantum algorithms. This motivates the study of opportunities for resource reduction in structured factoring problems that retain a demanding classical computational task. One such problem is the square-free decomposition of integers, ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06046v1",
+          "titre": "Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving",
+          "resume": "High-fidelity and robust qubit control is a fundamental requirement for scalable fault-tolerant quantum computation. In semiconductor platforms, however, achieving this goal is particularly challenging due to the presence of substantial charge noise. Here,we introduce a frequency-modulated concatenated continuous drive",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07350v1",
           "auteurs": [
-            "Priyanka Mukhopadhyay",
-            "Patrick Rall",
-            "Elisa B. Marty",
-            "Hari Krovi"
+            "Wei-Zhu Liao",
+            "Ao-Ran Li",
+            "Zhen-Zhen Kong",
+            "Rong-Long Ma"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Is training worth it? Matched-budget search over untrained circuits as a baseline for sparse dictionary learning with parameterized quantum-circuit atoms",
-          "resume": "Variational quantum models are usually judged by whether training improves them, but a sharper test is whether training beats the cheapest alternative that uses the same quantum resources: drawing many untrained circuits and keeping the best one by a locally measurable cost. We apply this test to sparse dictionary lear",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06036v1",
+          "titre": "Variational quantum computation of hyperfine structure and Zeeman splitting in hydrogen and alkali atoms",
+          "resume": "This work explores variational quantum algorithms for studying the hyperfine structure and Zeeman splitting of hydrogen and selected alkali-metal isotopes in an external magnetic field. Atomic Hamiltonians incorporating hyperfine, electronic Zeeman, and nuclear Zeeman interactions are mapped onto qubit operators for qu",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07349v1",
           "auteurs": [
-            "Ashley Stewart Morgan"
+            "M. R. Sree Devi",
+            "A. Ashik",
+            "M. Rohith"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
-          "resume": "High-rate quantum error-correcting codes offer a promising path to low-overhead fault-tolerant quantum computation. Logical memories and Clifford operations on such codes are now well developed, yet preparing magic states on them remains costly. In this work, we achieve resource-efficient magic state cultivation on bic",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05984v1",
+          "titre": "High-fidelity quantum gates for a hybrid atom-molecule array",
+          "resume": "Polar molecules provide long-lived qubits with a rich internal structure, but their direct interactions are weak, which makes entangling gates between them slow. Here we show that a single Rydberg atom can act as a fast and motion-robust mediator of entanglement for molecular qubits. The atom and the molecule interact ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07167v1",
           "auteurs": [
-            "Cheng-Cheng Yu",
-            "Zi-Han Chen",
-            "Ming-Cheng Chen",
-            "Chen Zhao"
+            "Matteo Bergonzoni",
+            "Guido Pupillo"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Curriculum Learning-Based Agent for Approximate Quantum State Preparation",
-          "resume": "In this work, a quantum architecture search framework for approximate quantum state preparation (QSP) is proposed. QSP is a challenging task, since the search space grows exponentially with the number of qubits, making the identification of the optimal circuit non-trivial. To address this problem, curriculum learning a",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05973v1",
+          "titre": "Monolithic laser-threshold magnetometry based on molecular spins",
+          "resume": "Optically addressable solid-state spins offer a route to quantum-limited magnetometry under ambient conditions, but finite fluorescence readout fidelity hinders the approach to the ultimate sensitivity in practice. Laser-threshold magnetometry (LTM) is promising to overcome the constraint via the optical readout contra",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07156v1",
           "auteurs": [
-            "Marco Mordacci",
-            "Michele Amoretti"
+            "Minna Zhang",
+            "Hao Wu",
+            "Xuri Yao",
+            "Qiuhong Luo"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
-          "resume": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations a",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05937v1",
+          "titre": "Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics",
+          "resume": "In this work, we develop a hybrid qubit--qumode quantum phase estimation algorithm tailored to cavity quantum electrodynamics, with particular emphasis on resolving polaritonic Rabi splittings. In our approach, a single ancillary qumode controls the evolution generated by the Pauli--Fierz Hamiltonian on a hybrid regist",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07146v1",
           "auteurs": [
-            "Alexander Knapen",
-            "Yuewen Hou",
-            "Michael J. Keiser",
-            "Chad Rigetti"
+            "Loris Delafosse",
+            "Even Chiari",
+            "Romain Hamard",
+            "Saad Yalouz"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Leggett inequality is violated by a two-qubit pure state if and only if its concurrence is larger than 0.8960",
-          "resume": "It is well known that any nonzero entanglement of a two-qubit pure state enables a violation of the Bell or Clauser-Horne-Shimony-Holt inequality, as a consequence of local realism. In contrast, the relation between entanglement and the violation of Leggett inequality, as a consequence of crypto-nonlocal realism, has n",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05841v1",
+          "titre": "PSQR: Geometry-Aligned Few-Qubit Learning for Local Positive-Semidefinite Descriptors",
+          "resume": "Visual trackers rely on repeatable landmarks that remain identifiable across camera motion. While a true corner produces strong image gradients along two distinct directions, sensor noise on a flat surface can exhibit the same directional balance at much lower amplitude. We introduce a hybrid classifier that scores cor",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07142v1",
           "auteurs": [
-            "Ji-Chong Yang",
-            "Yu Shi"
+            "Xiao-Ke Wang",
+            "Bo-Yan Zhang",
+            "Ruoting Dou",
+            "Han Jia"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method",
-          "resume": "Quantum algorithms for computational fluid dynamics can encode a lattice field in a number of qubits logarithmic in the number of sites, but reading out the full field requires a number of measurements that grows exponentially with the size of the register. We avoid this bottleneck by measuring a global observable, the",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05814v1",
+          "titre": "Exact non-Clifford gates from non-Abelian topological order",
+          "resume": "Non-Abelian topological phases give non-Clifford logical gates between stabiliser codes. We study which of them are exact. For the $D(S_3)$ gate set, a Galois symmetry forbids an exact $T$ gate, even with postselection, and a congruence modulo 3 forbids an exact CCZ from uncoupled qutrits with clean ancillas. The same ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07095v1",
           "auteurs": [
-            "Melvina Quartey",
-            "Oskari Kerppo",
-            "Ossi Niemimäki",
-            "William Steadman"
+            "Jakub Mareček",
+            "Rufus Lawrence"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Perfect Secrecy under Quantum Key Reuse: Copy Thresholds, Onset, and Noise",
-          "resume": "The one-time pad is unconditionally secure but cannot be reused. For quantum messages a sharper reuse question arises: one key encrypting many identical copies at once, and it is generically unsafe, since copies can leak what a single copy hides. We show that this reuse nonetheless has an exact, unconditionally secure ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05730v1",
+          "titre": "Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy",
+          "resume": "Computational methods are reshaping microscopy by extracting information beyond conventional imaging and correcting instrumental imperfections after acquisition. In electron microscopy, four-dimensional scanning transmission electron microscopy and computational reconstruction techniques have enabled retrospective aber",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07078v1",
           "auteurs": [
-            "Michael Ilan",
-            "Nir Sharon",
-            "Ira Wolfson"
+            "Chenyu Guo",
+            "Jian Li",
+            "Ting Lei",
+            "Peng Gao"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Two-photon resonance cascade in a driven particle in a box: Emergent three-level universality",
-          "resume": "We show that a periodically driven particle in a one-dimensional box exhibits a cascade of isolated two-photon resonances at intermediate drive strength, interspersed among a background of predominantly single-photon resonances. At each such resonance, the quantum dynamics is accurately captured by an effective three-l",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05722v1",
+          "titre": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
+          "resume": "Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent that analyzes code structures to design and implement tailor",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06857v1",
           "auteurs": [
-            "Vijay Ganesh Sadhasivam",
-            "Stuart C. Althorpe"
+            "Hong-Ye Hu",
+            "Shi-Xin Zhang"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Quantum computer simulation of critical mean-field systems: Third-order exceptional point and Kibble-Zurek mechanism",
-          "resume": "Exceptional-point dynamics and the Kibble-Zurek mechanism are two paradigmatic non-equilibrium phenomena of critical quantum systems, yet both pose major challenges for digital quantum simulation. While the former requires non-Hermitian evolution incompatible with standard unitary circuits, capturing the latter require",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05713v1",
+          "titre": "Optimal Control of Spin Qubit Shuttling in Silicon Devices",
+          "resume": "Scalable silicon quantum processors require coherent connections between spatially separated qubits, and spin qubit shuttling offers a promising means of transmitting quantum information. However, current shuttling schemes based on adiabatic control are often limited by nonadiabatic excitations and spin decoherence dur",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06832v1",
           "auteurs": [
-            "Ricardo Puebla",
-            "Fernando J. Gómez-Ruiz",
-            "Erik Torrontegui"
+            "Xiao-Yu Dong",
+            "Jun-Wei Luo",
+            "Wen-Long Ma"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps",
-          "resume": "Sample-based quantum diagonalization (SQD) and its Krylov extension build a subspace from configurations sampled on a quantum device. The result depends at once on the initial state, the active space and the device, and a single energy separates none of them. A correlated initial state built from frontier orbitals cost",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05710v1",
+          "titre": "Wide-field Quantum Imaging with Undetected Photons Using Bright Squeezed Vacuum",
+          "resume": "Quantum imaging with undetected photons (QIUP) has attracted considerable attention, in part because of its seemingly counterintuitive properties. Early work on QIUP was limited to the use of weak pumping, where the light generated by the nonlinear interaction consists of individual photon pairs. At stronger pumping th",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06783v1",
           "auteurs": [
-            " Doyeol",
-            " Ahn"
+            "Mahtab Amooei",
+            "Robert W. Boyd",
+            "Jeremy Upham",
+            "R. Margoth Cordova-Castro"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Transfer of quadrature squeezing via molecular modulation in hydrogen-filled hollow-core anti-resonant fibers",
-          "resume": "Squeezed states of light are central to quantum metrology and quantum technologies, and recent advances in their generation have enabled squeezing in states with large photon numbers. However, the techniques used to produce such states, such as parametric down-conversion, restrict the accessible frequencies, which limi",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05692v1",
+          "titre": "Engineering Bright Nonclassical Steady States through Occupation-Selective Transport",
+          "resume": "Maintaining a bright quantum field through continuous excitation and dissipation requires controlling the fluctuations introduced by the very processes that sustain it. We develop a theory of occupation-selective dissipative transport that separates the physical mechanisms responsible for number squeezing and localizat",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06688v1",
           "auteurs": [
-            "Miriam Lazo",
-            "Arturo Mena",
-            "Tasio Gonzalez-Raya",
-            "David Novoa"
+            "L. N. Ferreira",
+            "D. Z. Rossatto",
+            "A. S. M. de Castro",
+            "Celso J. Villas-Boas"
           ],
           "source": "arXiv"
         }
@@ -657,259 +460,69 @@
       "requete": "cat:quant-ph AND (abs:\"algorithm\" OR abs:\"simulation\")",
       "entrees": [
         {
-          "titre": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
-          "resume": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06317v1",
+          "titre": "Efficient pretty good measurements",
+          "resume": "Optimally discriminating elements of a known set of states is a central problem in quantum information theory. When the target set of states is uniformly distributed over the orbit of a compact group acting on a reference state, the so-called pretty good measurement (PGM) is sample-complexity optimal for this task. Unf",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07952v1",
           "auteurs": [
-            "Chan Bin Bark",
-            "Yoonil Koo",
-            "Kwang Jun Ahn",
-            "Youngsun Han"
+            "Maxwell West",
+            "Vladyslav Visnevskyi",
+            "Dmitry Grinko",
+            "Martin Larocca"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-          "resume": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the i",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06309v1",
+          "titre": "Decomposition for Binary Quadratic Problems: Combining Exact and Quantum Methods",
+          "resume": "Binary Quadratic Problems (BQP) are a class of combinatorial optimization problems that involve minimizing or maximizing a quadratic objective function with binary variables. BQP are often constrained by additional equalities and inequalities (quadratic or linear). These problems have applications in various fields, in",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07700v1",
           "auteurs": [
-            "Ryo Sakai",
-            "Kohei Suzuki"
+            "Baptiste Deshayes",
+            "Silvia Di Gregorio",
+            "Lucas Létocart"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-          "resume": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preservi",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06305v1",
+          "titre": "Learned Feature Insertion for Quantum Circuits",
+          "resume": "A classical multilayer perceptron (MLP) was trained across synthetic classification tasks to propose quantum data encoding circuits. At each step, the MLP used feature descriptors and a summary of the partial circuit to sample an unused feature, an encoding block, a placement, and discrete rotation weights. Class proba",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07554v1",
           "auteurs": [
-            "Ryo Sakai",
-            "Yu Yamashiro"
+            "Cecilia Silva da Costa Botelho"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
-          "resume": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation th",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06299v1",
+          "titre": "Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers",
+          "resume": "Hybrid quantum machine-learning models pass the measured outputs of a small quantum circuit to a classical network. Such models are almost always developed on noiseless simulators, but real quantum computers return noisy measurements, so a model that does well in simulation can fail on hardware. We show that this failu",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07547v1",
           "auteurs": [
-            "S Abel",
-            "M Spannowsky",
-            "S Williams"
+            "Pranav Nagendra Bykampadi",
+            "Shabnam Jabeen"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
-          "resume": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06277v1",
+          "titre": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
+          "resume": "The search for elusive Majorana zero modes in solid-state devices has occupied the scientific community for more than a decade. Their unambiguous detection is expected to rely on a braiding protocol that can verify their non-Abelian statistics. We use Trotterization to emulate a variant of a T-junction coupling-based p",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07481v1",
           "auteurs": [
-            "Habitamu Y. Walelign",
-            "Lokendra S. Dhami",
-            "John M. Nichol"
+            "Stefan Schmitz",
+            "Kevin Lively",
+            "Maike Drieb-Schön",
+            "Tim Bode"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Sampling from Pauli Representations of Quantum States",
-          "resume": "Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical representation of the quantum state can still produce accurate sampl",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06260v1",
-          "auteurs": [
-            "Michele Minervini",
-            "Josh Goldman",
-            "Mark M. Wilde",
-            "Zoë Holmes"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
-          "resume": "We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum. Prior barriers to PKE in the QROM either only applied to restricted settings where ce",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06198v1",
-          "auteurs": [
-            "Alper Cakan",
-            "Dakshita Khurana",
-            "Kabir Tomer"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Exploiting system geometry and spatial Markovianity to simulate quantum circuits",
-          "resume": "Quantum systems are generally hard to simulate, but physical structure can make them tractable. Low entanglement and low magic provide two familiar routes to efficient simulation but are not the only options. Here we exploit spatial Markovianity, the ability to predict missing correlations from nearby reduced density m",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06180v1",
-          "auteurs": [
-            "Manuel S. Rudolph",
-            "Zoë Holmes"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware",
-          "resume": "We report an engineering case study of a randomness service that measures qubits on IBM Heron processors, conditions the readout, and seeds SP 800-90A generators with it. We follow the entropy from the qubit to the seed and state at each step what is measured, what is assumed and what it costs. IBM's record of the exec",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06168v1",
-          "auteurs": [
-            "Hussain Billah",
-            "Nasrullah Masud",
-            "Md Murad Hossain Sarker"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Efficient optimal Clifford synthesis with global interactions",
-          "resume": "We study Clifford synthesis using free single-qubit Clifford gates and programmable all-to-all multiqubit Clifford gates, without ancillas. Building on the known worst-case-optimal upper bound of four multiqubit gates, we give complete recognition and synthesis methods for targets realizable with at most one, two, or t",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06108v1",
-          "auteurs": [
-            "Jonathan Nemirovsky",
-            "Lee Peleg",
-            "Amit Ben Kish",
-            "Yotam Shapira"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Finite-time detectability of gravity-induced entanglement in a laser interferometer",
-          "resume": "Gravity-induced entanglement offers a way to probe the quantum nature of gravity. We simulate homodyne measurements of two interferometer mirrors to test whether stronger stationary entanglement is easier to detect in a given measurement time. With a reconstruction based on causal and anti-causal Wiener filters, the de",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06073v1",
-          "auteurs": [
-            "Kosei Hatakeyama"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale",
-          "resume": "We provide a software package that, within a tensor network formalism, unifies state preparation, circuit compilation, and the optimization of a locally purified density operator's representation complexity. By providing a unified framework, we are able to quickly evaluate the performance of a wide class of different s",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06071v1",
-          "auteurs": [
-            "Amit Jamadagni",
-            "Eugene Dumitrescu"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Improved quantum algorithm for factoring integers with Jacobi symbol",
-          "resume": "Integer factorization is a central example of the computational advantage offered by quantum algorithms. This motivates the study of opportunities for resource reduction in structured factoring problems that retain a demanding classical computational task. One such problem is the square-free decomposition of integers, ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06046v1",
-          "auteurs": [
-            "Priyanka Mukhopadhyay",
-            "Patrick Rall",
-            "Elisa B. Marty",
-            "Hari Krovi"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Is training worth it? Matched-budget search over untrained circuits as a baseline for sparse dictionary learning with parameterized quantum-circuit atoms",
-          "resume": "Variational quantum models are usually judged by whether training improves them, but a sharper test is whether training beats the cheapest alternative that uses the same quantum resources: drawing many untrained circuits and keeping the best one by a locally measurable cost. We apply this test to sparse dictionary lear",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.06036v1",
-          "auteurs": [
-            "Ashley Stewart Morgan"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Fano resonance as a nanoscale thermal switch",
-          "resume": "Fano interference between a plasmonic nanostructure and a quantum object, such as a quantum emitter (QE), is a well-established phenomenon. When the QE is positioned within the plasmonic hotspot, its interaction with the localized surface plasmon modes can substantially reshape the absorption spectrum. Consequently, th",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05947v1",
-          "auteurs": [
-            "Mehmet Günay"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
-          "resume": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations a",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05937v1",
-          "auteurs": [
-            "Alexander Knapen",
-            "Yuewen Hou",
-            "Michael J. Keiser",
-            "Chad Rigetti"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method",
-          "resume": "Quantum algorithms for computational fluid dynamics can encode a lattice field in a number of qubits logarithmic in the number of sites, but reading out the full field requires a number of measurements that grows exponentially with the size of the register. We avoid this bottleneck by measuring a global observable, the",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05814v1",
-          "auteurs": [
-            "Melvina Quartey",
-            "Oskari Kerppo",
-            "Ossi Niemimäki",
-            "William Steadman"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Quantum computer simulation of critical mean-field systems: Third-order exceptional point and Kibble-Zurek mechanism",
-          "resume": "Exceptional-point dynamics and the Kibble-Zurek mechanism are two paradigmatic non-equilibrium phenomena of critical quantum systems, yet both pose major challenges for digital quantum simulation. While the former requires non-Hermitian evolution incompatible with standard unitary circuits, capturing the latter require",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05713v1",
-          "auteurs": [
-            "Ricardo Puebla",
-            "Fernando J. Gómez-Ruiz",
-            "Erik Torrontegui"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps",
-          "resume": "Sample-based quantum diagonalization (SQD) and its Krylov extension build a subspace from configurations sampled on a quantum device. The result depends at once on the initial state, the active space and the device, and a single energy separates none of them. A correlated initial state built from frontier orbitals cost",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05710v1",
-          "auteurs": [
-            " Doyeol",
-            " Ahn"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Transfer of quadrature squeezing via molecular modulation in hydrogen-filled hollow-core anti-resonant fibers",
-          "resume": "Squeezed states of light are central to quantum metrology and quantum technologies, and recent advances in their generation have enabled squeezing in states with large photon numbers. However, the techniques used to produce such states, such as parametric down-conversion, restrict the accessible frequencies, which limi",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05692v1",
-          "auteurs": [
-            "Miriam Lazo",
-            "Arturo Mena",
-            "Tasio Gonzalez-Raya",
-            "David Novoa"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Stabilizer tensor networks: advantages and limitations",
-          "resume": "Stabilizer tensor networks (STNs), such as the widely studied Clifford-augmented matrix product states (CAMPS), combine Clifford optimization with tensor network compression to efficiently represent many-body quantum states. Here, we introduce the nonstabilizer entanglement width (NsEW), based on which we develop a sys",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05603v1",
-          "auteurs": [
-            "Yuguo Shao",
-            "Zhenyu Chen",
-            "Yimin Lu",
-            "Song Cheng"
-          ],
-          "source": "arXiv"
-        },
-        {
-          "titre": "Reading Orientation from Quantum Subspace Encodings",
-          "resume": "Grassmann manifold features represent a set of $k$ vectors by the subspace they span and are used in machine learning. On a quantum computer this subspace can be encoded as a $k$-fermion state whose amplitudes are its Plücker coordinates, prepared with $O(k^2 r)$ Givens rotations. The encoding loses the orientation of ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05547v1",
+          "titre": "Classical checkpoints in quantum reasoning: tight bounds on restart cost and reliability",
+          "resume": "Reasoning in several steps depends on the ability to reuse an intermediate conclusion. A lemma, once proved, serves as a premise in later deductions without its proof being repeated. Reasoning systems designed to run on quantum hardware need the same ability. Such systems are of interest because interference among comp",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07470v1",
           "auteurs": [
             "Andrea Gasparini",
             "Diego Iacopetta"
@@ -917,39 +530,215 @@
           "source": "arXiv"
         },
         {
-          "titre": "A noise-robust implementation of time-reversal Krylov quantum diagonalization",
-          "resume": "Krylov quantum diagonalization methods have emerged as a promising use case for quantum computers. However, many existing implementations pose challenges on near-term quantum hardware due to their instability in noisy settings and the need for controlled operations. We implement the recently developed Krylov Time Rever",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05534v1",
+          "titre": "Certifying Quantum Storage in a Target Mode under Imperfect Locality",
+          "resume": "A multimode memory can return a qubit perfectly even when its target mode holds only the classical key needed to read the qubit from another mode. Erasing the key can then destroy retrieved entanglement, so disturbing the target shows only that it was necessary. We show how to test the target's quantum role at a specif",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07463v1",
           "auteurs": [
-            "Jesús Cobos",
-            "Adam Byrne",
-            "Joana Fraxanet",
-            "Nicola Mariella"
+            "Shirwan Abdullah"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Gate-Level Implementation of the Quantum Pathwise Lasso",
-          "resume": "Quantum algorithms for the pathwise Lasso offer a quadratic improvement in query complexity over classical search, while their implementation costs remain unquantified. We construct gate-level circuit implementations of Doriguello et al.'s exact and approximate quantum selectors, validate them through circuit simulatio",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05447v1",
+          "titre": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+          "resume": "Resource estimation provides key guidance for the design of efficient fault-tolerant quantum computers. In particular, quantum attack on ECC-256 is a cryptographically-relevant widespread benchmark. Quantum low-density parity-check (qLDPC) codes allow for spatially efficient computing architectures capable of such an a",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07454v1",
           "auteurs": [
-            "Nausherwan Malik",
-            "Muhammad Faryad",
-            "Tushar Vaidya"
+            "Diane Zink",
+            "Louis Vignoli"
           ],
           "source": "arXiv"
         },
         {
-          "titre": "Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms",
-          "resume": "Best arm identification, also known as pure exploration, is a fundamental problem in the multi-armed bandit (MAB) model. The problem has received attention from the quantum computing perspective, and recent quantum algorithms have achieved $O(n/Δ_{[2]})$ query complexity for identifying the best arm with high constant ",
-          "date": "2026-12-03",
-          "lien": "http://arxiv.org/abs/2612.05168v1",
+          "titre": "End-to-End Machine Learning Method of Optimizing Quantum Circuit using ZX-Calculus",
+          "resume": "Quantum circuit optimization is essential for practical implementation of quantum algorithms on physical platforms and ZX-calculus offers a flexible language for circuit simplification through rewriting the diagram sequentially. However, circuit extraction from an arbitrary diagram remains a major obstacle to applying ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07437v1",
           "auteurs": [
-            "Haoran Li",
-            "Chen Wang",
-            "Xuchuang Wang"
+            "Xue Chen",
+            "Tao Zhang",
+            "Yadong Wu",
+            "Xiaodi Li"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Inverse-free shift-invert imaginary-time evolution for excited-state preparation",
+          "resume": "Preparing eigenstates near a chosen energy helps probe thermalization and localization in disordered quantum systems. The existing inverse-free shift-invert method fits a new state at each time step by nonlinear least squares. We derive a linear circuit update equivalent to the first Gauss-Newton step of this fit. The ",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07403v1",
+          "auteurs": [
+            "Yu-Hao Chen",
+            "Renata Wong"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Spectral tunability and measurement-fueled work extraction in a sinusoidally modulated quantum well",
+          "resume": "We investigate the spectral control of measurement-fueled work extraction for a particle in a hard-walled well with a sinusoidally modulated bottom, which serves as the working medium of a single-bath, measurement-driven quantum engine. A sparse Dirichlet-basis representation treats arbitrary integer spatial frequencie",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07367v1",
+          "auteurs": [
+            "Tunde Joseph Osunmusanmi",
+            "Rahma Reda Mohamed",
+            "Berihu Teklu"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving",
+          "resume": "High-fidelity and robust qubit control is a fundamental requirement for scalable fault-tolerant quantum computation. In semiconductor platforms, however, achieving this goal is particularly challenging due to the presence of substantial charge noise. Here,we introduce a frequency-modulated concatenated continuous drive",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07350v1",
+          "auteurs": [
+            "Wei-Zhu Liao",
+            "Ao-Ran Li",
+            "Zhen-Zhen Kong",
+            "Rong-Long Ma"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Variational quantum computation of hyperfine structure and Zeeman splitting in hydrogen and alkali atoms",
+          "resume": "This work explores variational quantum algorithms for studying the hyperfine structure and Zeeman splitting of hydrogen and selected alkali-metal isotopes in an external magnetic field. Atomic Hamiltonians incorporating hyperfine, electronic Zeeman, and nuclear Zeeman interactions are mapped onto qubit operators for qu",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07349v1",
+          "auteurs": [
+            "M. R. Sree Devi",
+            "A. Ashik",
+            "M. Rohith"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests",
+          "resume": "Channel loss hinders device-independent conference key agreement, where secrecy relies on joint correlations while each receiver decodes independently. We study tripartite routed Bell tests with Alice at a fixed station and an independent common switch directing Bob's and Charlie's systems to nearby or lossy, erasure-r",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07326v1",
+          "auteurs": [
+            "Xin Kuang",
+            "Xingyuan Bu",
+            "Yuqian Zhou",
+            "Yi-Zheng Zhen"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE",
+          "resume": "Large language model (LLM) agents can develop computational chemistry algorithms by revising candidate programs in light of their performance. Here we investigate an agent-in-the-loop design in which the algorithm calls an LLM agent during execution and uses its response to determine the next numerical operation. We ap",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07285v1",
+          "auteurs": [
+            "Jianpeng Chen",
+            "Zirui Sheng",
+            "Jinjun Zeng",
+            "Cunxi Gong"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics",
+          "resume": "In this work, we develop a hybrid qubit--qumode quantum phase estimation algorithm tailored to cavity quantum electrodynamics, with particular emphasis on resolving polaritonic Rabi splittings. In our approach, a single ancillary qumode controls the evolution generated by the Pauli--Fierz Hamiltonian on a hybrid regist",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07146v1",
+          "auteurs": [
+            "Loris Delafosse",
+            "Even Chiari",
+            "Romain Hamard",
+            "Saad Yalouz"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "PSQR: Geometry-Aligned Few-Qubit Learning for Local Positive-Semidefinite Descriptors",
+          "resume": "Visual trackers rely on repeatable landmarks that remain identifiable across camera motion. While a true corner produces strong image gradients along two distinct directions, sensor noise on a flat surface can exhibit the same directional balance at much lower amplitude. We introduce a hybrid classifier that scores cor",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07142v1",
+          "auteurs": [
+            "Xiao-Ke Wang",
+            "Bo-Yan Zhang",
+            "Ruoting Dou",
+            "Han Jia"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
+          "resume": "Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent that analyzes code structures to design and implement tailor",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06857v1",
+          "auteurs": [
+            "Hong-Ye Hu",
+            "Shi-Xin Zhang"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
+          "resume": "We determine the exact finite-sample information optimum for proper learners of noiseless cyclic thresholds on $2L$ points with uniform inputs, at a prescribed expected population risk. The information cost is the expected relative entropy of the prediction law to a uniform reference. As $m\\to\\infty$ with $L/m^2\\to\\inf",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06689v1",
+          "auteurs": [
+            "Bikram Khanal",
+            "Pablo Rivas"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Structural blind spots and certified logical risk in postselected quantum decoding",
+          "resume": "A local decoder can assign zero error probability to a wrong logical prediction. At fixed syndrome, the interior class is unique exactly when $\\ker H_U\\subseteq\\ker L_U$. Minimum fault weights determine the low-noise limit of conditional failure. Canonical recomposition gives simultaneous risk bounds for multiple local",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.06668v1",
+          "auteurs": [
+            "Vicenzo Scavino Alfaro"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Near-optimal learning of observable dynamics in digital quantum simulation",
+          "resume": "Digital quantum simulation (DQS) harnesses the power of programmable quantum processors to probe complex quantum many-body dynamics, bringing previously inaccessible physical phenomena within experimental reach. However, systematically exploring these dynamics across broad Hamiltonian parameter spaces remains prohibiti",
+          "date": "2026-12-03",
+          "lien": "http://arxiv.org/abs/2612.06634v1",
+          "auteurs": [
+            "Yiming Lu",
+            "Xinbiao Wang",
+            "Yi-Hsin Lin",
+            "Antao Xiang"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization",
+          "resume": "T-count optimization is a central problem in quantum compilation, both for reducing fault-tolerant execution costs and for understanding non-Clifford resource requirements of quantum computing. Many existing methods exploit phase-polynomial identities but restrict optimization to commuting blocks. Recent work on multip",
+          "date": "2026-12-03",
+          "lien": "http://arxiv.org/abs/2612.06602v1",
+          "auteurs": [
+            "Hanyu Wang",
+            "Jason Cong"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Quantum Trust",
+          "resume": "Social interactions ensure trust through signals and mechanisms such as escrows, contracts, voting protocols, and encrypted messages. Unfortunately, information disclosed during these interactions remains retrievable due to leaked keys, dishonest participants, or being hacked by clever algorithms or quantum computers. ",
+          "date": "2026-12-03",
+          "lien": "http://arxiv.org/abs/2612.06519v1",
+          "auteurs": [
+            "Tad Hogg",
+            "Bernardo Huberman"
+          ],
+          "source": "arXiv"
+        },
+        {
+          "titre": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
+          "resume": "Objective: Quantum machine learning is a promising route to better generalisation from the limited labelled data typical of breast imaging. We compare variational quantum models with matched classical models on clinical breast-imaging tasks and quantify the circuit resources that amplitude encoding of mammograms requir",
+          "date": "2026-12-03",
+          "lien": "http://arxiv.org/abs/2612.06503v1",
+          "auteurs": [
+            "Rana Saad",
+            "Achraf Toufah",
+            "Moulay Youssef El Hafidi"
           ],
           "source": "arXiv"
         }
@@ -958,26 +747,31 @@
     "Audit & intégrité logicielle": {
       "source": "arXiv",
       "requete": "abs:\"supply chain\" AND cat:cs.SE",
-      "entrees": []
+      "entrees": [
+        {
+          "titre": "Efficient Software Security Evaluation: A Human-in-the-Loop Approach",
+          "resume": "The security of complex software projects is influenced by many factors, such as code quality, system configurations, and their supply chain ecosystem, including review processes and CI/CD security. This paper addresses the challenges associated with evaluating the security posture of such projects, particularly in reg",
+          "date": "2026-12-04",
+          "lien": "http://arxiv.org/abs/2612.07335v1",
+          "auteurs": [
+            "Christian Banse",
+            "Immanuel Kunz",
+            "Alexander Küchler",
+            "Leutrim Shala"
+          ],
+          "source": "arXiv"
+        }
+      ]
     },
     "Actualité tech": {
       "source": "Hacker News",
       "entrees": [
         {
-          "titre": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "lien": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "discussion": "https://news.ycombinator.com/item?id=50736464",
-          "points": 1000,
-          "commentaires": 237,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
           "titre": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
           "lien": "https://an.dywa.ng/ecc.html",
           "discussion": "https://news.ycombinator.com/item?id=50762585",
-          "points": 948,
-          "commentaires": 637,
+          "points": 1000,
+          "commentaires": 679,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
@@ -985,8 +779,8 @@
           "titre": "I quit big tech to build with AI",
           "lien": "https://drawsolve.com/blog/building-with-ai",
           "discussion": "https://news.ycombinator.com/item?id=50754860",
-          "points": 854,
-          "commentaires": 472,
+          "points": 884,
+          "commentaires": 494,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
@@ -994,8 +788,8 @@
           "titre": "Intellectual Debt After Generative AI",
           "lien": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
           "discussion": "https://news.ycombinator.com/item?id=50757517",
-          "points": 627,
-          "commentaires": 418,
+          "points": 728,
+          "commentaires": 488,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
@@ -1003,108 +797,72 @@
           "titre": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
           "lien": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
           "discussion": "https://news.ycombinator.com/item?id=50760520",
-          "points": 605,
-          "commentaires": 341,
+          "points": 624,
+          "commentaires": 356,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "A fictional, and simplified, account of an AI-enabled attack",
-          "lien": "https://ai-killchain.airwars.org",
-          "discussion": "https://news.ycombinator.com/item?id=50742477",
-          "points": 546,
-          "commentaires": 457,
-          "date": "2026-12-03",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Objections to \"AI\"",
-          "lien": "https://eugenrochko.com/robots",
-          "discussion": "https://news.ycombinator.com/item?id=50729515",
-          "points": 497,
-          "commentaires": 723,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Code-driven AI illustrations are more useful than images from image models",
-          "lien": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "discussion": "https://news.ycombinator.com/item?id=50724017",
-          "points": 470,
-          "commentaires": 201,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "The bitter lesson ate your AI factory",
-          "lien": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-          "discussion": "https://news.ycombinator.com/item?id=50727922",
-          "points": 448,
-          "commentaires": 304,
-          "date": "2026-12-02",
+          "titre": "NSA weighing restrictions on AI-powered cryptography work",
+          "lien": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "discussion": "https://news.ycombinator.com/item?id=50787397",
+          "points": 445,
+          "commentaires": 456,
+          "date": "2026-12-06",
           "source": "Hacker News"
         },
         {
           "titre": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
           "lien": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
           "discussion": "https://news.ycombinator.com/item?id=50756365",
-          "points": 364,
-          "commentaires": 339,
+          "points": 373,
+          "commentaires": 347,
           "date": "2026-12-04",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-          "lien": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-          "discussion": "https://news.ycombinator.com/item?id=50718594",
-          "points": 271,
-          "commentaires": 235,
-          "date": "2026-12-01",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Redmond WA Police secretly implemented AI mass surveillance",
-          "lien": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-          "discussion": "https://news.ycombinator.com/item?id=50752383",
-          "points": 263,
-          "commentaires": 241,
-          "date": "2026-12-03",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-          "lien": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-          "discussion": "https://news.ycombinator.com/item?id=50729675",
-          "points": 243,
-          "commentaires": 273,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "AI adoption is an org design problem",
-          "lien": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-          "discussion": "https://news.ycombinator.com/item?id=50733215",
-          "points": 197,
-          "commentaires": 177,
-          "date": "2026-12-02",
           "source": "Hacker News"
         },
         {
           "titre": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
           "lien": "https://andonlabs.com/evals/mmm-bench",
           "discussion": "https://news.ycombinator.com/item?id=50769052",
-          "points": 192,
-          "commentaires": 112,
+          "points": 287,
+          "commentaires": 192,
           "date": "2026-12-05",
           "source": "Hacker News"
         },
         {
-          "titre": "AI 'prepping' for the medium term",
-          "lien": "https://anil.recoil.org/notes/ai-prepping",
-          "discussion": "https://news.ycombinator.com/item?id=50730923",
-          "points": 162,
-          "commentaires": 186,
-          "date": "2026-12-02",
+          "titre": "Redmond WA Police secretly implemented AI mass surveillance",
+          "lien": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+          "discussion": "https://news.ycombinator.com/item?id=50752383",
+          "points": 265,
+          "commentaires": 242,
+          "date": "2026-12-03",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "lien": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "discussion": "https://news.ycombinator.com/item?id=50777949",
+          "points": 204,
+          "commentaires": 94,
+          "date": "2026-12-05",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "lien": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "discussion": "https://news.ycombinator.com/item?id=50792109",
+          "points": 192,
+          "commentaires": 61,
+          "date": "2026-12-07",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "lien": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "discussion": "https://news.ycombinator.com/item?id=50773867",
+          "points": 154,
+          "commentaires": 71,
+          "date": "2026-12-05",
           "source": "Hacker News"
         },
         {
@@ -1117,38 +875,47 @@
           "source": "Hacker News"
         },
         {
+          "titre": "StudyBolt – Every AI study tool combined into one platform",
+          "lien": "https://studybolt.ai/",
+          "discussion": "https://news.ycombinator.com/item?id=50787683",
+          "points": 103,
+          "commentaires": 0,
+          "date": "2026-12-06",
+          "source": "Hacker News"
+        },
+        {
           "titre": "Ask HN: What non-AI products are you working on?",
           "lien": "https://news.ycombinator.com/item?id=50760079",
           "discussion": "https://news.ycombinator.com/item?id=50760079",
-          "points": 78,
-          "commentaires": 101,
+          "points": 88,
+          "commentaires": 113,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "Sanders Declares a National Emergency on AI",
-          "lien": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
-          "discussion": "https://news.ycombinator.com/item?id=50739428",
-          "points": 58,
-          "commentaires": 49,
-          "date": "2026-12-03",
+          "titre": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "lien": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+          "discussion": "https://news.ycombinator.com/item?id=50774533",
+          "points": 82,
+          "commentaires": 12,
+          "date": "2026-12-05",
           "source": "Hacker News"
         },
         {
-          "titre": "Iran threatens to attack AI data centers; US residents send facility addresses",
-          "lien": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-          "discussion": "https://news.ycombinator.com/item?id=50738805",
-          "points": 55,
-          "commentaires": 24,
-          "date": "2026-12-03",
+          "titre": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+          "lien": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+          "discussion": "https://news.ycombinator.com/item?id=50775498",
+          "points": 61,
+          "commentaires": 6,
+          "date": "2026-12-05",
           "source": "Hacker News"
         },
         {
           "titre": "Who is accountable for the acts of AI systems?",
           "lien": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
           "discussion": "https://news.ycombinator.com/item?id=50765531",
-          "points": 54,
-          "commentaires": 70,
+          "points": 57,
+          "commentaires": 78,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
@@ -1156,81 +923,63 @@
           "titre": "Bitcoin drops below $50k on fears AI will crack its encryption",
           "lien": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
           "discussion": "https://news.ycombinator.com/item?id=50765013",
-          "points": 52,
+          "points": 53,
           "commentaires": 33,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-          "lien": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-          "discussion": "https://news.ycombinator.com/item?id=50721170",
-          "points": 49,
-          "commentaires": 6,
-          "date": "2026-12-01",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-          "lien": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-          "discussion": "https://news.ycombinator.com/item?id=50746648",
-          "points": 48,
-          "commentaires": 17,
-          "date": "2026-12-03",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-          "lien": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-          "discussion": "https://news.ycombinator.com/item?id=50733442",
-          "points": 48,
-          "commentaires": 16,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-          "lien": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-          "discussion": "https://news.ycombinator.com/item?id=50731275",
-          "points": 48,
-          "commentaires": 3,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-          "lien": "https://therightsmonster.org/",
-          "discussion": "https://news.ycombinator.com/item?id=50736019",
-          "points": 44,
-          "commentaires": 49,
-          "date": "2026-12-02",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "AI Victory Conditions",
-          "lien": "https://cottageindustry.ai/p/victory-conditions",
-          "discussion": "https://news.ycombinator.com/item?id=50763235",
-          "points": 35,
-          "commentaires": 111,
-          "date": "2026-12-04",
+          "titre": "Time to Replace the Managers with AI?",
+          "lien": "https://openexecutive.ai",
+          "discussion": "https://news.ycombinator.com/item?id=50780803",
+          "points": 51,
+          "commentaires": 63,
+          "date": "2026-12-06",
           "source": "Hacker News"
         },
         {
           "titre": "Show HN: AI tools that run in browser via WebGPU with no uploads",
           "lien": "https://offlaneai.com/",
           "discussion": "https://news.ycombinator.com/item?id=50766754",
-          "points": 34,
+          "points": 39,
           "commentaires": 18,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "How to dehumanize AI chatbots",
-          "lien": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-          "discussion": "https://news.ycombinator.com/item?id=50721908",
-          "points": 30,
-          "commentaires": 83,
-          "date": "2026-12-01",
+          "titre": "AI Victory Conditions",
+          "lien": "https://cottageindustry.ai/p/victory-conditions",
+          "discussion": "https://news.ycombinator.com/item?id=50763235",
+          "points": 37,
+          "commentaires": 120,
+          "date": "2026-12-04",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+          "lien": "https://opsh.dev/",
+          "discussion": "https://news.ycombinator.com/item?id=50785564",
+          "points": 32,
+          "commentaires": 19,
+          "date": "2026-12-06",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "AI data centers are paying up to 20x more than homebuilders for land",
+          "lien": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+          "discussion": "https://news.ycombinator.com/item?id=50774430",
+          "points": 32,
+          "commentaires": 2,
+          "date": "2026-12-05",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Ask HN: Are PRs still the right way to review AI written code?",
+          "lien": "https://news.ycombinator.com/item?id=50780860",
+          "discussion": "https://news.ycombinator.com/item?id=50780860",
+          "points": 29,
+          "commentaires": 45,
+          "date": "2026-12-06",
           "source": "Hacker News"
         },
         {
@@ -1243,30 +992,21 @@
           "source": "Hacker News"
         },
         {
-          "titre": "Task Force Realizing AI's Promise for All Americans",
-          "lien": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
-          "discussion": "https://news.ycombinator.com/item?id=50742821",
-          "points": 26,
-          "commentaires": 25,
-          "date": "2026-12-03",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
-          "lien": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
-          "discussion": "https://news.ycombinator.com/item?id=50721971",
-          "points": 26,
-          "commentaires": 17,
-          "date": "2026-12-01",
-          "source": "Hacker News"
-        },
-        {
-          "titre": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
-          "lien": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-          "discussion": "https://news.ycombinator.com/item?id=50719346",
+          "titre": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+          "lien": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+          "discussion": "https://news.ycombinator.com/item?id=50792833",
           "points": 25,
-          "commentaires": 15,
-          "date": "2026-12-01",
+          "commentaires": 0,
+          "date": "2026-12-07",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Six Experts on Reclaiming AI for the Public Good",
+          "lien": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+          "discussion": "https://news.ycombinator.com/item?id=50780151",
+          "points": 23,
+          "commentaires": 2,
+          "date": "2026-12-06",
           "source": "Hacker News"
         },
         {
@@ -1276,6 +1016,51 @@
           "points": 22,
           "commentaires": 9,
           "date": "2026-12-03",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "AI is to academic research what the tractor was to farming",
+          "lien": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+          "discussion": "https://news.ycombinator.com/item?id=50776770",
+          "points": 22,
+          "commentaires": 4,
+          "date": "2026-12-05",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+          "lien": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
+          "discussion": "https://news.ycombinator.com/item?id=50791373",
+          "points": 21,
+          "commentaires": 1,
+          "date": "2026-12-07",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Collection of AI-checked math and CS formalizations in Lean 4",
+          "lien": "https://github.com/google-deepmind/formal-papers",
+          "discussion": "https://news.ycombinator.com/item?id=50776430",
+          "points": 18,
+          "commentaires": 2,
+          "date": "2026-12-05",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+          "lien": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+          "discussion": "https://news.ycombinator.com/item?id=50790346",
+          "points": 17,
+          "commentaires": 10,
+          "date": "2026-12-07",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+          "lien": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+          "discussion": "https://news.ycombinator.com/item?id=50780267",
+          "points": 17,
+          "commentaires": 4,
+          "date": "2026-12-06",
           "source": "Hacker News"
         },
         {
@@ -1291,18 +1076,45 @@
           "titre": "Ask HN: Will we need gyms for our brains in the age of AI?",
           "lien": "https://news.ycombinator.com/item?id=50763837",
           "discussion": "https://news.ycombinator.com/item?id=50763837",
-          "points": 14,
-          "commentaires": 11,
+          "points": 16,
+          "commentaires": 18,
           "date": "2026-12-04",
           "source": "Hacker News"
         },
         {
-          "titre": "You have to be disagreeable to use AI well",
-          "lien": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-          "discussion": "https://news.ycombinator.com/item?id=50730334",
-          "points": 14,
-          "commentaires": 6,
-          "date": "2026-12-02",
+          "titre": "A California lawmaker wants to stop AI from being used to write the state's laws",
+          "lien": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+          "discussion": "https://news.ycombinator.com/item?id=50795781",
+          "points": 16,
+          "commentaires": 3,
+          "date": "2026-12-07",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Air France Crew Told to Track Passengers Who Didn't Eat or Drink",
+          "lien": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink/",
+          "discussion": "https://news.ycombinator.com/item?id=50779913",
+          "points": 15,
+          "commentaires": 10,
+          "date": "2026-12-06",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "Apple could build an App Store for AI agents",
+          "lien": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "discussion": "https://news.ycombinator.com/item?id=50793031",
+          "points": 15,
+          "commentaires": 5,
+          "date": "2026-12-07",
+          "source": "Hacker News"
+        },
+        {
+          "titre": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+          "lien": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+          "discussion": "https://news.ycombinator.com/item?id=50778579",
+          "points": 15,
+          "commentaires": 1,
+          "date": "2026-12-05",
           "source": "Hacker News"
         },
         {
@@ -1313,26 +1125,17 @@
           "commentaires": 4,
           "date": "2026-12-03",
           "source": "Hacker News"
-        },
-        {
-          "titre": "US Rep. Massie: AI safety is \"about trying to maintain power\" for AI labs",
-          "lien": "https://twitter.com/RepThomasMassie/status/2128264430538621403",
-          "discussion": "https://news.ycombinator.com/item?id=50743845",
-          "points": 13,
-          "commentaires": 1,
-          "date": "2026-12-03",
-          "source": "Hacker News"
         }
       ]
     }
   },
   "erreurs": [],
   "compte": {
-    "Fiabilité & hallucinations IA": 19,
-    "Vérification & provenance": 8,
+    "Fiabilité & hallucinations IA": 6,
+    "Vérification & provenance": 4,
     "Quantique — matériel": 25,
-    "Quantique — algorithmes": 25,
-    "Audit & intégrité logicielle": 0,
+    "Quantique — algorithmes": 24,
+    "Audit & intégrité logicielle": 1,
     "Actualité tech": 40
   }
 }
